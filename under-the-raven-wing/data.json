@@ -2846,7 +2846,7 @@
       "templateId": "template_1788173914879",
       "fieldData": {
         "name": "«СТАЯ»",
-        "image": "https://raven-hd.github.io/hogsmeade/under-the-raven-wing/images/other/11.11/mirror.png[/img][/width][/center]",
+        "image": "https://raven-hd.github.io/hogsmeade/under-the-raven-wing/images/other/11.11/mirror.png",
         "productType": "зеркало",
         "composition": "",
         "description": "Каждый человек мечтает о своей небольшой стае, а то и о нескольких. Вашему вниманию — зеркало со стаей: стильное и красивое. Как и все когтевранское.",
@@ -3071,6 +3071,24 @@
       "shop": "raven",
       "id": 1795551926755,
       "sku": "RV-027"
+    },
+    {
+      "category": "воздух custom air",
+      "group": "воздух",
+      "collection": "custom air",
+      "name": "«ОСЕННИЙ СЕМЕСТР»",
+      "templateId": "template_1775038151410",
+      "fieldData": {
+        "name": "«ОСЕННИЙ СЕМЕСТР»",
+        "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/e14b839e90f39e3730d7e9112ef2602a16b897e6/under-the-raven-wing/images/air/VZ-013-9694478c.png",
+        "productType": "консервированный воздух",
+        "description": "Банка с запахом вечной осени и осеннего семестра, чтобы даже зима не бесила.",
+        "price": "83",
+        "label": ""
+      },
+      "shop": "raven",
+      "id": 1796944158486,
+      "sku": "VZ-013"
     }
   ],
   "templates": [
@@ -4962,7 +4980,8 @@
       "RV-024": "1795551791174",
       "RV-025": "1795551834084",
       "RV-026": "1795551872903",
-      "RV-027": "1795551926755"
+      "RV-027": "1795551926755",
+      "VZ-013": "1796944158486"
     }
   },
   "catalogName": "",
