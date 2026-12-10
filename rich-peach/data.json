@@ -1519,6 +1519,177 @@
       "shop": "peach",
       "id": 1795553085300,
       "sku": "CV-044"
+    },
+    {
+      "category": "Цветочная лавка lucky pech",
+      "group": "Цветочная лавка",
+      "collection": "lucky pech",
+      "name": "«LP-L25/11»",
+      "templateId": "template_1782507999186",
+      "fieldData": {
+        "name": "«LP-L25/11»",
+        "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/484c33d976c44bd5b758fdb34df98d5dc568aea1/rich-peach/images/flowers/CV-045-23840441.png",
+        "productType": "букет",
+        "composition": "клематис, вереск, ромашка, астра, физалис, лилия, скабиоза, хризантема, фрезия, ранункулюс, гвоздика, георгин",
+        "description": "Воздушный букет в нежной пудровой гамме, сочетающий персиковые, кремовые и приглушенно-розовые оттенки. Выразительные крупные цветы дополнены изящными сезонными акцентами, придающими композиции естественность и легкость.",
+        "price": "60",
+        "note1": "Блейк"
+      },
+      "shop": "peach",
+      "id": 1796940302086,
+      "sku": "CV-045"
+    },
+    {
+      "category": "Цветочная лавка lucky pech",
+      "group": "Цветочная лавка",
+      "collection": "lucky pech",
+      "name": "«LUCKY PEACH — M25.11»",
+      "templateId": "template_1782507999186",
+      "fieldData": {
+        "name": "«LUCKY PEACH — M25.11»",
+        "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/07a87d1c6404d0d24a87fa0e26117a468baf5fa6/rich-peach/images/flowers/CV-046-ea1162d7.png",
+        "productType": "цветочная композиция",
+        "composition": "лилия, роза, гортензия, альстромерия, гербера, калла, ромашка, гвоздика, орхидея",
+        "description": "Выразительная цветочная композиция в глубоких винных оттенках, оформленная в лаконичном деревянном ящичке. Благородная палитра, контрастные фактуры и сдержанное оформление создают элегантный мужской букет с характером.",
+        "price": "40",
+        "note1": "Блейк "
+      },
+      "shop": "peach",
+      "id": 1796940662016,
+      "sku": "CV-046"
+    },
+    {
+      "category": "Цветочная лавка lucky pech",
+      "group": "Цветочная лавка",
+      "collection": "lucky pech",
+      "name": "«LUCKY PEACH — M25.11/2»",
+      "templateId": "template_1782507999186",
+      "fieldData": {
+        "name": "«LUCKY PEACH — M25.11/2»",
+        "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/b1fc9886f3b2384b51c89a945d6272af17fec2d1/rich-peach/images/flowers/CV-047-afae7071.png",
+        "productType": "цветочная композиция",
+        "composition": "хризантема, гвоздика, роза, орхидея, лилия, тюльпан, скабиоза, фрезия",
+        "description": "Нежная и немного дерзкая композиция в дымчато-голубых и молочных оттенках. Свободная асимметричная сборка, необычная сумочка с золотым полумесяцем и небрежно завязанные ленты придают букету очаровательную непосредственность и капельку волшебства.",
+        "price": "40",
+        "note1": "Блейк"
+      },
+      "shop": "peach",
+      "id": 1796941120248,
+      "sku": "CV-047"
+    },
+    {
+      "category": "Цветочная лавка custom bouquet",
+      "group": "Цветочная лавка",
+      "collection": "custom bouquet",
+      "name": "«КРЕМОВЫЕ ПИОНЫ»",
+      "templateId": "template_1782507999186",
+      "fieldData": {
+        "name": "«КРЕМОВЫЕ ПИОНЫ»",
+        "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/5961c9cd5fbfa66a407ba5ece28c68049b52b360/rich-peach/images/flowers/CV-048-a66a6bdb.png",
+        "productType": "монобукет",
+        "composition": "пионы",
+        "description": "Нежный монобукет из девяти кремовых пионов с едва распустившимися бутонами. Естественная зелень и шелковая серо-голубая лента подчеркивают красоту цветов. Простое и элегантное оформление без упаковки и лишнего декора.",
+        "price": "52",
+        "note1": "Блейк"
+      },
+      "shop": "peach",
+      "id": 1796941615414,
+      "sku": "CV-048"
+    },
+    {
+      "category": "Цветочная лавка custom bouquet",
+      "group": "Цветочная лавка",
+      "collection": "custom bouquet",
+      "name": "«ЛАВАНДОВОЕ ОБЛАКО»",
+      "templateId": "template_1782507999186",
+      "fieldData": {
+        "name": "«ЛАВАНДОВОЕ ОБЛАКО»",
+        "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/486b2343711621139c21d9bd60e46b9b546667e1/rich-peach/images/flowers/CV-049-fc773135.png",
+        "productType": "букет",
+        "composition": "вереск, астра, георгин",
+        "description": "Легкий сезонный букет в приглушенных лавандовых оттенках. Пышный георгин, изящные астры и воздушные веточки вереска создают естественную, немного небрежную композицию. Двухцветная упаковка в кремовых и сиреневых тонах мягко дополняет цветы.",
+        "price": "24",
+        "note1": "Блейк"
+      },
+      "shop": "peach",
+      "id": 1796941952361,
+      "sku": "CV-049"
+    },
+    {
+      "category": "Цветочная лавка custom bouquet",
+      "group": "Цветочная лавка",
+      "collection": "custom bouquet",
+      "name": "«ГЛОТОК ВЕСНЫ»",
+      "templateId": "template_1782507999186",
+      "fieldData": {
+        "name": "«ГЛОТОК ВЕСНЫ»",
+        "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/be3d454d94a17fb9d0f1069cf0e068a9d1b50bdd/rich-peach/images/flowers/CV-050-d0cec92d.png",
+        "productType": "цветочная композиция",
+        "composition": "гортензия, фрезия, рускус, вереск",
+        "description": "Небольшая стильная композиция в бумажном стаканчике. Серо-голубая гортензия в сочетании с белоснежной фрезией, пудровым вереском и свежей зеленью создает легкое и непринужденное настроение.",
+        "price": "22",
+        "note1": "Блейк"
+      },
+      "shop": "peach",
+      "id": 1796942218587,
+      "sku": "CV-050"
+    },
+    {
+      "category": "Цветочная лавка custom bouquet",
+      "group": "Цветочная лавка",
+      "collection": "custom bouquet",
+      "name": "«НОЧНОЙ САД»",
+      "templateId": "template_1782507999186",
+      "fieldData": {
+        "name": "«НОЧНОЙ САД»",
+        "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/e4bc49cc87e90a516a2ca07d74284745810b3260/rich-peach/images/flowers/CV-051-2d854a70.png",
+        "productType": "цветочная композиция",
+        "composition": "целозия, тацца, амарант, эвкалипт",
+        "description": "Эффектная композиция с готическим характером в глубокой винной гамме. Экзотические темные таццы, бархатистые соцветия целозии и ниспадающий амарант дополнены серебристой зеленью эвкалипта. Высокий матовый тубус подчеркивает необычный силуэт и современный стиль букета.",
+        "price": "72",
+        "note1": "Блейк "
+      },
+      "shop": "peach",
+      "id": 1796942767208,
+      "sku": "CV-051"
+    },
+    {
+      "category": "Цветочная лавка custom bouquet",
+      "group": "Цветочная лавка",
+      "collection": "custom bouquet",
+      "name": "«ОСЕННИЕ ФОНАРИКИ»",
+      "templateId": "template_1782507999186",
+      "fieldData": {
+        "name": "«ОСЕННИЕ ФОНАРИКИ»",
+        "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/0022e6199a96449ed0d5b884ffde09152e01e36f/rich-peach/images/flowers/CV-052-1d19a34d.png",
+        "productType": "цветочная композиция",
+        "composition": "физалис, вереск, георгин, питтоспорум",
+        "description": "Необычная сезонная композиция, объединяющая глубокие винные, лавандовые и теплые янтарные оттенки. Бархатистые георгины контрастируют с ажурными фонариками физалиса и тонкими веточками вереска. Асимметричная сборка и фигурная упаковка придают букету современный художественный характер.",
+        "price": "51",
+        "note1": "Блейк"
+      },
+      "shop": "peach",
+      "id": 1796943043826,
+      "sku": "CV-052"
+    },
+    {
+      "category": "Цветочная лавка custom bouquet",
+      "group": "Цветочная лавка",
+      "collection": "custom bouquet",
+      "name": "«МУРЧАТЕЛЬНЫЙ ДЕНЬ»",
+      "templateId": "template_1782507999186",
+      "fieldData": {
+        "name": "«МУРЧАТЕЛЬНЫЙ ДЕНЬ»",
+        "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/4234363771daa106a75bf726dbe7dea864ad5012/rich-peach/images/flowers/CV-053-e088c8b9.png",
+        "productType": "цветочная композиция",
+        "composition": "роза, скабиоза, вереск",
+        "description": "Воздушная композиция из лавандовых роз, белоснежной скабиозы и нежных веточек вереска в плетеной корзине. Свободная сборка и невесомая сиреневая лента создают ощущение естественной красоты цветущего сада.",
+        "price": "62",
+        "note1": "Блейк"
+      },
+      "shop": "peach",
+      "id": 1796943416301,
+      "sku": "CV-053"
     }
   ],
   "templates": [
@@ -2687,7 +2858,16 @@
       "CV-041": "1792744706670",
       "CV-042": "1793260578562",
       "CV-043": "1794084393479",
-      "CV-044": "1795553085300"
+      "CV-044": "1795553085300",
+      "CV-045": "1796940302086",
+      "CV-046": "1796940662016",
+      "CV-047": "1796941120248",
+      "CV-048": "1796941615414",
+      "CV-049": "1796941952361",
+      "CV-050": "1796942218587",
+      "CV-051": "1796942767208",
+      "CV-052": "1796943043826",
+      "CV-053": "1796943416301"
     }
   },
   "catalogName": "",
