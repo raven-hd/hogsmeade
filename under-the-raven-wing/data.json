@@ -3089,6 +3089,96 @@
       "shop": "raven",
       "id": 1796944158486,
       "sku": "VZ-013"
+    },
+    {
+      "category": "урбеч christmas fair | 2027",
+      "name": "«КОКОСОВАЯ ЗВЕЗДА»",
+      "templateId": "template_1788173914879",
+      "fieldData": {
+        "name": "«КОКОСОВАЯ ЗВЕЗДА»",
+        "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/under-the-raven-wing/images/urbech/RV-028.webp",
+        "productType": "Урбеч из кокоса",
+        "composition": "Кокос",
+        "description": "Нежный кокосовый вкус с мягкими сливочными нотами. Ложечка тропического уюта посреди зимней метели.",
+        "price": "10"
+      },
+      "id": 1797250500000,
+      "group": "урбеч",
+      "collection": "christmas fair | 2027",
+      "shop": "raven",
+      "sku": "RV-028"
+    },
+    {
+      "category": "урбеч christmas fair | 2027",
+      "name": "«МИНДАЛЬНОЕ РОЖДЕСТВО»",
+      "templateId": "template_1788173914879",
+      "fieldData": {
+        "name": "«МИНДАЛЬНОЕ РОЖДЕСТВО»",
+        "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/under-the-raven-wing/images/urbech/RV-029.webp",
+        "productType": "Миндальный урбеч",
+        "composition": "Миндаль",
+        "description": "Бархатистый миндальный вкус с деликатной ореховой сладостью. Идеальное дополнение к тостам и неспешному рождественскому завтраку.",
+        "price": "10"
+      },
+      "id": 1797250500001,
+      "group": "урбеч",
+      "collection": "christmas fair | 2027",
+      "shop": "raven",
+      "sku": "RV-029"
+    },
+    {
+      "category": "урбеч christmas fair | 2027",
+      "name": "«ОРЕХОВЫЙ СОЧЕЛЬНИК»",
+      "templateId": "template_1788173914879",
+      "fieldData": {
+        "name": "«ОРЕХОВЫЙ СОЧЕЛЬНИК»",
+        "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/under-the-raven-wing/images/urbech/RV-030.webp",
+        "productType": "Урбеч из грецкого ореха",
+        "composition": "Грецкий орех",
+        "description": "Насыщенный вкус грецкого ореха с тонкой благородной терпкостью. Для тех, кто любит согреваться уютом, а не только пледом.",
+        "price": "10"
+      },
+      "id": 1797250500002,
+      "group": "урбеч",
+      "collection": "christmas fair | 2027",
+      "shop": "raven",
+      "sku": "RV-030"
+    },
+    {
+      "category": "урбеч christmas fair | 2027",
+      "name": "«РОЖДЕСТВЕНСКОЕ КЕШЬЮ»",
+      "templateId": "template_1788173914879",
+      "fieldData": {
+        "name": "«РОЖДЕСТВЕНСКОЕ КЕШЬЮ»",
+        "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/under-the-raven-wing/images/urbech/RV-031.webp",
+        "productType": "Урбеч из кешью",
+        "composition": "Кешью",
+        "description": "Мягкая кремовая текстура и деликатный сливочно-ореховый вкус. Нежное лакомство к утреннему чаю и праздничным десертам.",
+        "price": "10"
+      },
+      "id": 1797250500003,
+      "group": "урбеч",
+      "collection": "christmas fair | 2027",
+      "shop": "raven",
+      "sku": "RV-031"
+    },
+    {
+      "category": "урбеч christmas fair | 2027",
+      "name": "«ПРАЗДНИЧНЫЙ АРАХИС»",
+      "templateId": "template_1788173914879",
+      "fieldData": {
+        "name": "«ПРАЗДНИЧНЫЙ АРАХИС»",
+        "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/under-the-raven-wing/images/urbech/RV-032.webp",
+        "productType": "Арахисовый урбеч",
+        "composition": "Арахис",
+        "description": "Густой, выразительный арахисовый вкус с приятными обжаренными нотами. Особенно хорош на хрустящем тосте к горячему какао.",
+        "price": "10"
+      },
+      "id": 1797250500004,
+      "group": "урбеч",
+      "collection": "christmas fair | 2027",
+      "shop": "raven",
+      "sku": "RV-032"
     }
   ],
   "templates": [
@@ -4981,7 +5071,12 @@
       "RV-025": "1795551834084",
       "RV-026": "1795551872903",
       "RV-027": "1795551926755",
-      "VZ-013": "1796944158486"
+      "VZ-013": "1796944158486",
+      "RV-028": "1797250500000",
+      "RV-029": "1797250500001",
+      "RV-030": "1797250500002",
+      "RV-031": "1797250500003",
+      "RV-032": "1797250500004"
     }
   },
   "catalogName": "",
