@@ -3092,15 +3092,15 @@
     },
     {
       "category": "урбеч christmas fair | 2027",
-      "name": "«КОКОСОВАЯ ЗВЕЗДА»",
+      "name": "КОКОСОВАЯ ЗВЕЗДА",
       "templateId": "template_1788173914879",
       "fieldData": {
-        "name": "«КОКОСОВАЯ ЗВЕЗДА»",
+        "name": "КОКОСОВАЯ ЗВЕЗДА",
         "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/under-the-raven-wing/images/urbech/RV-028.webp",
         "productType": "Урбеч из кокоса",
         "composition": "Кокос",
         "description": "Нежный кокосовый вкус с мягкими сливочными нотами. Ложечка тропического уюта посреди зимней метели.",
-        "price": "10"
+        "price": "100500"
       },
       "id": 1797250500000,
       "group": "урбеч",
@@ -3110,15 +3110,15 @@
     },
     {
       "category": "урбеч christmas fair | 2027",
-      "name": "«МИНДАЛЬНОЕ РОЖДЕСТВО»",
+      "name": "МИНДАЛЬНОЕ РОЖДЕСТВО",
       "templateId": "template_1788173914879",
       "fieldData": {
-        "name": "«МИНДАЛЬНОЕ РОЖДЕСТВО»",
+        "name": "МИНДАЛЬНОЕ РОЖДЕСТВО",
         "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/under-the-raven-wing/images/urbech/RV-029.webp",
         "productType": "Миндальный урбеч",
         "composition": "Миндаль",
         "description": "Бархатистый миндальный вкус с деликатной ореховой сладостью. Идеальное дополнение к тостам и неспешному рождественскому завтраку.",
-        "price": "10"
+        "price": "100500"
       },
       "id": 1797250500001,
       "group": "урбеч",
@@ -3128,15 +3128,15 @@
     },
     {
       "category": "урбеч christmas fair | 2027",
-      "name": "«ОРЕХОВЫЙ СОЧЕЛЬНИК»",
+      "name": "ОРЕХОВЫЙ СОЧЕЛЬНИК",
       "templateId": "template_1788173914879",
       "fieldData": {
-        "name": "«ОРЕХОВЫЙ СОЧЕЛЬНИК»",
+        "name": "ОРЕХОВЫЙ СОЧЕЛЬНИК",
         "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/under-the-raven-wing/images/urbech/RV-030.webp",
         "productType": "Урбеч из грецкого ореха",
         "composition": "Грецкий орех",
         "description": "Насыщенный вкус грецкого ореха с тонкой благородной терпкостью. Для тех, кто любит согреваться уютом, а не только пледом.",
-        "price": "10"
+        "price": "100500"
       },
       "id": 1797250500002,
       "group": "урбеч",
@@ -3146,15 +3146,15 @@
     },
     {
       "category": "урбеч christmas fair | 2027",
-      "name": "«РОЖДЕСТВЕНСКОЕ КЕШЬЮ»",
+      "name": "РОЖДЕСТВЕНСКОЕ КЕШЬЮ",
       "templateId": "template_1788173914879",
       "fieldData": {
-        "name": "«РОЖДЕСТВЕНСКОЕ КЕШЬЮ»",
+        "name": "РОЖДЕСТВЕНСКОЕ КЕШЬЮ",
         "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/under-the-raven-wing/images/urbech/RV-031.webp",
         "productType": "Урбеч из кешью",
         "composition": "Кешью",
         "description": "Мягкая кремовая текстура и деликатный сливочно-ореховый вкус. Нежное лакомство к утреннему чаю и праздничным десертам.",
-        "price": "10"
+        "price": "100500"
       },
       "id": 1797250500003,
       "group": "урбеч",
@@ -3164,21 +3164,783 @@
     },
     {
       "category": "урбеч christmas fair | 2027",
-      "name": "«ПРАЗДНИЧНЫЙ АРАХИС»",
+      "name": "ПРАЗДНИЧНЫЙ АРАХИС",
       "templateId": "template_1788173914879",
       "fieldData": {
-        "name": "«ПРАЗДНИЧНЫЙ АРАХИС»",
+        "name": "ПРАЗДНИЧНЫЙ АРАХИС",
         "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/under-the-raven-wing/images/urbech/RV-032.webp",
         "productType": "Арахисовый урбеч",
         "composition": "Арахис",
         "description": "Густой, выразительный арахисовый вкус с приятными обжаренными нотами. Особенно хорош на хрустящем тосте к горячему какао.",
-        "price": "10"
+        "price": "100500"
       },
       "id": 1797250500004,
       "group": "урбеч",
       "collection": "christmas fair | 2027",
       "shop": "raven",
       "sku": "RV-032"
+    },
+    {
+      "category": "свечи christmas fair | 2027",
+      "name": "МЕЧТАЮ О ТЕПЛЕ",
+      "templateId": "template_color_variant_2026",
+      "fieldData": {
+        "name": "МЕЧТАЮ О ТЕПЛЕ",
+        "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/under-the-raven-wing/images/candles/ognyata/o4_hd.webp",
+        "productType": "свеча",
+        "description": "Каждый из нас в студеную зимнюю пору мечтает поскорее оказаться дома, а в нашем случае — в общей гостиной у камина и насладиться теплом и звуком потрескивания поленьев. Пусть же эта милая козочка подарит вам частичку тепла!",
+        "price": "10",
+        "label": ""
+      },
+      "shop": "raven",
+      "id": 1797293000001,
+      "group": "свечи",
+      "collection": "christmas fair | 2027",
+      "sku": "SV-074",
+      "variants": [
+        {
+          "id": "g",
+          "label": "Гриффиндор",
+          "hex": "#AA5359",
+          "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/under-the-raven-wing/images/candles/ognyata/o4_g.webp"
+        },
+        {
+          "id": "h",
+          "label": "Пуффендуй",
+          "hex": "#C5A65A",
+          "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/under-the-raven-wing/images/candles/ognyata/o4_h.webp"
+        },
+        {
+          "id": "r",
+          "label": "Когтевран",
+          "hex": "#6F89B1",
+          "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/under-the-raven-wing/images/candles/ognyata/o4_r.webp"
+        },
+        {
+          "id": "s",
+          "label": "Слизерин",
+          "hex": "#61836D",
+          "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/under-the-raven-wing/images/candles/ognyata/o4_s.webp"
+        },
+        {
+          "id": "hd",
+          "label": "Общешкольный",
+          "hex": "#9875B5",
+          "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/under-the-raven-wing/images/candles/ognyata/o4_hd.webp"
+        }
+      ],
+      "variantKind": "факультет"
+    },
+    {
+      "category": "свечи christmas fair | 2027",
+      "name": "МЕЧТАЮ О ПОДАРКЕ",
+      "templateId": "template_color_variant_2026",
+      "fieldData": {
+        "name": "МЕЧТАЮ О ПОДАРКЕ",
+        "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/under-the-raven-wing/images/candles/ognyata/o3_hd.webp",
+        "productType": "свеча",
+        "description": "Если есть повод для подарка, то не упустите его, а если просто спонтанно, то ещё лучше! Хоть эта свеча и кажется маленькой, зато она дарит большое количество приятных эмоций, потому что просто так!",
+        "price": "10",
+        "label": ""
+      },
+      "shop": "raven",
+      "id": 1797293000002,
+      "group": "свечи",
+      "collection": "christmas fair | 2027",
+      "sku": "SV-075",
+      "variants": [
+        {
+          "id": "g",
+          "label": "Гриффиндор",
+          "hex": "#AA5359",
+          "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/under-the-raven-wing/images/candles/ognyata/o3_g.webp"
+        },
+        {
+          "id": "h",
+          "label": "Пуффендуй",
+          "hex": "#C5A65A",
+          "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/under-the-raven-wing/images/candles/ognyata/o3_h.webp"
+        },
+        {
+          "id": "r",
+          "label": "Когтевран",
+          "hex": "#6F89B1",
+          "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/under-the-raven-wing/images/candles/ognyata/o3_r.webp"
+        },
+        {
+          "id": "s",
+          "label": "Слизерин",
+          "hex": "#61836D",
+          "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/under-the-raven-wing/images/candles/ognyata/o3_s.webp"
+        },
+        {
+          "id": "hd",
+          "label": "Общешкольный",
+          "hex": "#9875B5",
+          "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/under-the-raven-wing/images/candles/ognyata/o3_hd.webp"
+        }
+      ],
+      "variantKind": "факультет"
+    },
+    {
+      "category": "свечи christmas fair | 2027",
+      "name": "МЕЧТАЮ О ПРАЗДНИКЕ",
+      "templateId": "template_color_variant_2026",
+      "fieldData": {
+        "name": "МЕЧТАЮ О ПРАЗДНИКЕ",
+        "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/under-the-raven-wing/images/candles/ognyata/o1_hd.webp",
+        "productType": "свеча",
+        "description": "Веселье, танцы, конфетти и поздравления с наступающим Новым годом до утра — что может быть лучше? Эта свеча в виде козочки напомнит вам, что праздник уже не за горами и вообще «Праздник к нам приходит, праздник к нам приходит!»",
+        "price": "10",
+        "label": ""
+      },
+      "shop": "raven",
+      "id": 1797293000003,
+      "group": "свечи",
+      "collection": "christmas fair | 2027",
+      "sku": "SV-076",
+      "variants": [
+        {
+          "id": "g",
+          "label": "Гриффиндор",
+          "hex": "#AA5359",
+          "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/under-the-raven-wing/images/candles/ognyata/o1_g.webp"
+        },
+        {
+          "id": "h",
+          "label": "Пуффендуй",
+          "hex": "#C5A65A",
+          "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/under-the-raven-wing/images/candles/ognyata/o1_h.webp"
+        },
+        {
+          "id": "r",
+          "label": "Когтевран",
+          "hex": "#6F89B1",
+          "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/under-the-raven-wing/images/candles/ognyata/o1_r.webp"
+        },
+        {
+          "id": "s",
+          "label": "Слизерин",
+          "hex": "#61836D",
+          "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/under-the-raven-wing/images/candles/ognyata/o1_s.webp"
+        },
+        {
+          "id": "hd",
+          "label": "Общешкольный",
+          "hex": "#9875B5",
+          "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/under-the-raven-wing/images/candles/ognyata/o1_hd.webp"
+        }
+      ],
+      "variantKind": "факультет"
+    },
+    {
+      "category": "свечи christmas fair | 2027",
+      "name": "МЕЧТАЮ О ЕЛИ",
+      "templateId": "template_color_variant_2026",
+      "fieldData": {
+        "name": "МЕЧТАЮ О ЕЛИ",
+        "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/under-the-raven-wing/images/candles/ognyata/o5_hd.webp",
+        "productType": "свеча",
+        "description": "Если в доме есть украшенная гирляндами, дождиком и ёлочными игрушками рождественская ель, то это плюс вайб к Happy New Year! А если нет ели, это не беда, прелестная свеча с этим праздничным деревом поможет передать то самое чувство предстоящего праздника.",
+        "price": "10",
+        "label": ""
+      },
+      "shop": "raven",
+      "id": 1797293000004,
+      "group": "свечи",
+      "collection": "christmas fair | 2027",
+      "sku": "SV-077",
+      "variants": [
+        {
+          "id": "g",
+          "label": "Гриффиндор",
+          "hex": "#AA5359",
+          "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/under-the-raven-wing/images/candles/ognyata/o5_g.webp"
+        },
+        {
+          "id": "h",
+          "label": "Пуффендуй",
+          "hex": "#C5A65A",
+          "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/under-the-raven-wing/images/candles/ognyata/o5_h.webp"
+        },
+        {
+          "id": "r",
+          "label": "Когтевран",
+          "hex": "#6F89B1",
+          "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/under-the-raven-wing/images/candles/ognyata/o5_r.webp"
+        },
+        {
+          "id": "s",
+          "label": "Слизерин",
+          "hex": "#61836D",
+          "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/under-the-raven-wing/images/candles/ognyata/o5_s.webp"
+        },
+        {
+          "id": "hd",
+          "label": "Общешкольный",
+          "hex": "#9875B5",
+          "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/under-the-raven-wing/images/candles/ognyata/o5_hd.webp"
+        }
+      ],
+      "variantKind": "факультет"
+    },
+    {
+      "category": "свечи christmas fair | 2027",
+      "name": "МЕЧТАЮ О ЧУДЕ",
+      "templateId": "template_color_variant_2026",
+      "fieldData": {
+        "name": "МЕЧТАЮ О ЧУДЕ",
+        "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/under-the-raven-wing/images/candles/ognyata/o2_hd.webp",
+        "productType": "свеча",
+        "description": "Слышите? Что это? Это бой курантов, а это значит, что пришла пора загадывать желание! Самое главное — искренне верить, и чудо обязательно случится.",
+        "price": "10",
+        "label": ""
+      },
+      "shop": "raven",
+      "id": 1797293000005,
+      "group": "свечи",
+      "collection": "christmas fair | 2027",
+      "sku": "SV-078",
+      "variants": [
+        {
+          "id": "g",
+          "label": "Гриффиндор",
+          "hex": "#AA5359",
+          "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/under-the-raven-wing/images/candles/ognyata/o2_g.webp"
+        },
+        {
+          "id": "h",
+          "label": "Пуффендуй",
+          "hex": "#C5A65A",
+          "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/under-the-raven-wing/images/candles/ognyata/o2_h.webp"
+        },
+        {
+          "id": "r",
+          "label": "Когтевран",
+          "hex": "#6F89B1",
+          "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/under-the-raven-wing/images/candles/ognyata/o2_r.webp"
+        },
+        {
+          "id": "s",
+          "label": "Слизерин",
+          "hex": "#61836D",
+          "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/under-the-raven-wing/images/candles/ognyata/o2_s.webp"
+        },
+        {
+          "id": "hd",
+          "label": "Общешкольный",
+          "hex": "#9875B5",
+          "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/under-the-raven-wing/images/candles/ognyata/o2_hd.webp"
+        }
+      ],
+      "variantKind": "факультет"
+    },
+    {
+      "category": "фруктокозочки christmas fair | 2027",
+      "group": "фруктокозочки",
+      "collection": "christmas fair | 2027",
+      "name": "А Я — ЯБЛОКО, ВИШУ ВЫСОКО, ГЛЯЖУ ДАЛЕКО",
+      "templateId": "template_1788173914879",
+      "fieldData": {
+        "name": "А Я — ЯБЛОКО, ВИШУ ВЫСОКО, ГЛЯЖУ ДАЛЕКО",
+        "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/under-the-raven-wing/images/toys/fruktokozy/fk_1.webp",
+        "productType": "ёлочная игрушка",
+        "composition": "",
+        "description": "Эта очаровательная козочка, словно сорванная прямо с ветки, одета в яркий костюмчик спелого яблока. Идеальный выбор для тех, кто ценит классику с игривым акцентом.",
+        "price": "100500"
+      },
+      "shop": "raven",
+      "id": 1797311000001,
+      "sku": "RV-033"
+    },
+    {
+      "category": "фруктокозочки christmas fair | 2027",
+      "group": "фруктокозочки",
+      "collection": "christmas fair | 2027",
+      "name": "А Я — ПОМЕЛО КУШАЙ СМЕЛО",
+      "templateId": "template_1788173914879",
+      "fieldData": {
+        "name": "А Я — ПОМЕЛО КУШАЙ СМЕЛО",
+        "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/under-the-raven-wing/images/toys/fruktokozy/fk_2.webp",
+        "productType": "ёлочная игрушка",
+        "composition": "",
+        "description": "Эта жизнерадостная козочка приоделась в костюмчик сочного помело, которое готово подарить заряд бодрости и хорошего настроения. Идеальный выбор для создания атмосферы праздника и веселья.",
+        "price": "100500"
+      },
+      "shop": "raven",
+      "id": 1797311000002,
+      "sku": "RV-034"
+    },
+    {
+      "category": "фруктокозочки christmas fair | 2027",
+      "group": "фруктокозочки",
+      "collection": "christmas fair | 2027",
+      "name": "А Я — ПИТАХАЙЯ, ИЗ ДРАКОНЬЕГО КРАЯ",
+      "templateId": "template_1788173914879",
+      "fieldData": {
+        "name": "А Я — ПИТАХАЙЯ, ИЗ ДРАКОНЬЕГО КРАЯ",
+        "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/under-the-raven-wing/images/toys/fruktokozy/fk_3.webp",
+        "productType": "ёлочная игрушка",
+        "composition": "",
+        "description": "Удивите всех этой экзотической козочкой, одетой в костюмчик драконьего фрукта! Эта игрушка станет настоящим украшением вашей ёлки и добавит нотку тропического волшебства.",
+        "price": "100500"
+      },
+      "shop": "raven",
+      "id": 1797311000003,
+      "sku": "RV-035"
+    },
+    {
+      "category": "фруктокозочки christmas fair | 2027",
+      "group": "фруктокозочки",
+      "collection": "christmas fair | 2027",
+      "name": "А Я — ЧЕРНИКА, НА ЦВЕТ МОЙ ПОСМОТРИ-КА!",
+      "templateId": "template_1788173914879",
+      "fieldData": {
+        "name": "А Я — ЧЕРНИКА, НА ЦВЕТ МОЙ ПОСМОТРИ-КА!",
+        "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/under-the-raven-wing/images/toys/fruktokozy/fk_5.webp",
+        "productType": "ёлочная игрушка",
+        "composition": "",
+        "description": "Погрузитесь в атмосферу летнего леса с этой милой козочкой в костюмчике спелой черники. Эта игрушка привнесет в ваш дом нотку таинственности и природной красоты.",
+        "price": "100500"
+      },
+      "shop": "raven",
+      "id": 1797311000004,
+      "sku": "RV-036"
+    },
+    {
+      "category": "фруктокозочки christmas fair | 2027",
+      "group": "фруктокозочки",
+      "collection": "christmas fair | 2027",
+      "name": "А Я — ПЕРСИК, ВКУСНЫЙ, КАК КЕКСИК",
+      "templateId": "template_1788173914879",
+      "fieldData": {
+        "name": "А Я — ПЕРСИК, ВКУСНЫЙ, КАК КЕКСИК",
+        "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/under-the-raven-wing/images/toys/fruktokozy/fk_4.webp",
+        "productType": "ёлочная игрушка",
+        "composition": "",
+        "description": "Нежность и тепло — вот что излучает эта козочка в бархатистом персиковом костюмчике. Эта игрушка подарит вашему дому уют и легкое, радостное настроение.",
+        "price": "100500"
+      },
+      "shop": "raven",
+      "id": 1797311000005,
+      "sku": "RV-037"
+    },
+    {
+      "category": "снежные шары christmas fair | 2027",
+      "group": "снежные шары",
+      "collection": "christmas fair | 2027",
+      "name": "ТАЙНА ВЕТРЕНИЦЫ",
+      "templateId": "template_color_variant_2026",
+      "fieldData": {
+        "name": "ТАЙНА ВЕТРЕНИЦЫ",
+        "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/under-the-raven-wing/images/snow_globe/snowglobe_anemone_blue.webp",
+        "productType": "снежный шар",
+        "composition": "",
+        "description": "Анемона, которую ещё называют ветреницей, укрылась под стеклом от зимнего ветра. За прозрачными стенками кружится снег, а её лепестки продолжают хранить дыхание весны.",
+        "price": "100500"
+      },
+      "shop": "raven",
+      "id": 1797311000006,
+      "sku": "RV-038",
+      "variants": [
+        {
+          "id": "blue",
+          "label": "Синий",
+          "hex": "#46649D",
+          "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/under-the-raven-wing/images/snow_globe/snowglobe_anemone_blue.webp"
+        },
+        {
+          "id": "coral",
+          "label": "Коралловый",
+          "hex": "#D67D73",
+          "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/under-the-raven-wing/images/snow_globe/snowglobe_anemone_coral.webp"
+        },
+        {
+          "id": "burgundy",
+          "label": "Бордовый",
+          "hex": "#702B41",
+          "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/under-the-raven-wing/images/snow_globe/snowglobe_anemone_burgundy.webp"
+        },
+        {
+          "id": "white",
+          "label": "Белый",
+          "hex": "#EEE7E0",
+          "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/under-the-raven-wing/images/snow_globe/snowglobe_anemone_white.webp"
+        },
+        {
+          "id": "pink",
+          "label": "Розовый",
+          "hex": "#D99EB7",
+          "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/under-the-raven-wing/images/snow_globe/snowglobe_anemone_pink.webp"
+        }
+      ],
+      "variantKind": "цвет"
+    },
+    {
+      "category": "снежные шары christmas fair | 2027",
+      "group": "снежные шары",
+      "collection": "christmas fair | 2027",
+      "name": "ЛИЛЕЙНОЕ БЕЗМОЛВИЕ",
+      "templateId": "template_color_variant_2026",
+      "fieldData": {
+        "name": "ЛИЛЕЙНОЕ БЕЗМОЛВИЕ",
+        "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/under-the-raven-wing/images/snow_globe/snowglobe_lily_white.webp",
+        "productType": "снежный шар",
+        "composition": "",
+        "description": "Лилия распустилась среди снежной тишины — изящная и немного торжественная. Кажется, даже метель замедляет свой танец, чтобы не тревожить этот цветок.",
+        "price": "100500"
+      },
+      "shop": "raven",
+      "id": 1797311000007,
+      "sku": "RV-039",
+      "variants": [
+        {
+          "id": "white",
+          "label": "Белый",
+          "hex": "#EEE9DD",
+          "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/under-the-raven-wing/images/snow_globe/snowglobe_lily_white.webp"
+        },
+        {
+          "id": "pink",
+          "label": "Розовый",
+          "hex": "#D7A6B0",
+          "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/under-the-raven-wing/images/snow_globe/snowglobe_lily_pink.webp"
+        },
+        {
+          "id": "yellow",
+          "label": "Жёлтый",
+          "hex": "#E4C45F",
+          "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/under-the-raven-wing/images/snow_globe/snowglobe_lily_yellow.webp"
+        },
+        {
+          "id": "orange",
+          "label": "Оранжевый",
+          "hex": "#D87838",
+          "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/under-the-raven-wing/images/snow_globe/snowglobe_lily_orange.webp"
+        },
+        {
+          "id": "burgundy",
+          "label": "Бордовый",
+          "hex": "#71304A",
+          "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/under-the-raven-wing/images/snow_globe/snowglobe_lily_burgundy.webp"
+        }
+      ],
+      "variantKind": "цвет"
+    },
+    {
+      "category": "снежные шары christmas fair | 2027",
+      "group": "снежные шары",
+      "collection": "christmas fair | 2027",
+      "name": "ПОСЛАНИЕ ИРИДЫ",
+      "templateId": "template_color_variant_2026",
+      "fieldData": {
+        "name": "ПОСЛАНИЕ ИРИДЫ",
+        "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/under-the-raven-wing/images/snow_globe/snowglobe_iris_blue_violet.webp",
+        "productType": "снежный шар",
+        "composition": "",
+        "description": "Ирис, цветок, названный в честь вестницы радуги Ириды, соединяет под стеклом два времени года. Снаружи зима, а внутри — обещание весны.",
+        "price": "100500"
+      },
+      "shop": "raven",
+      "id": 1797311000008,
+      "sku": "RV-040",
+      "variants": [
+        {
+          "id": "blue_violet",
+          "label": "Васильковый + сине-фиолетовый",
+          "hex": "#6176B5",
+          "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/under-the-raven-wing/images/snow_globe/snowglobe_iris_blue_violet.webp"
+        },
+        {
+          "id": "white_sapphire",
+          "label": "Белый + сапфировый",
+          "hex": "#EEE9E0",
+          "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/under-the-raven-wing/images/snow_globe/snowglobe_iris_white_sapphire.webp"
+        },
+        {
+          "id": "yellow_violet",
+          "label": "Лимонный + фиолетовый",
+          "hex": "#F1D27A",
+          "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/under-the-raven-wing/images/snow_globe/snowglobe_iris_yellow_violet.webp"
+        },
+        {
+          "id": "peach_burgundy",
+          "label": "Персиковый + бордовый",
+          "hex": "#E4AA91",
+          "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/under-the-raven-wing/images/snow_globe/snowglobe_iris_peach_burgundy.webp"
+        }
+      ],
+      "variantKind": "цвет"
+    },
+    {
+      "category": "снежные шары christmas fair | 2027",
+      "group": "снежные шары",
+      "collection": "christmas fair | 2027",
+      "name": "ВОПРЕКИ МОРОЗАМ",
+      "templateId": "template_color_variant_2026",
+      "fieldData": {
+        "name": "ВОПРЕКИ МОРОЗАМ",
+        "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/under-the-raven-wing/images/snow_globe/snowglobe_hellebore_pearl.webp",
+        "productType": "снежный шар",
+        "composition": "",
+        "description": "Нежный морозник распустился наперекор стуже. Его цветы под снежным покровом — напоминание, что даже зимой случаются чудеса.",
+        "price": "100500"
+      },
+      "shop": "raven",
+      "id": 1797311000009,
+      "sku": "RV-041",
+      "variants": [
+        {
+          "id": "pearl",
+          "label": "Жемчужно-белый с розоватой каймой",
+          "hex": "#E5DEE2",
+          "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/under-the-raven-wing/images/snow_globe/snowglobe_hellebore_pearl.webp"
+        },
+        {
+          "id": "cream",
+          "label": "Кремовый",
+          "hex": "#E8DEB9",
+          "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/under-the-raven-wing/images/snow_globe/snowglobe_hellebore_cream.webp"
+        },
+        {
+          "id": "pink",
+          "label": "Розовый",
+          "hex": "#CA7C94",
+          "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/under-the-raven-wing/images/snow_globe/snowglobe_hellebore_pink.webp"
+        },
+        {
+          "id": "sage",
+          "label": "Шалфейный",
+          "hex": "#9DAC95",
+          "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/under-the-raven-wing/images/snow_globe/snowglobe_hellebore_sage.webp"
+        }
+      ],
+      "variantKind": "цвет"
+    },
+    {
+      "category": "снежные шары christmas fair | 2027",
+      "group": "снежные шары",
+      "collection": "christmas fair | 2027",
+      "name": "ФИАЛКОВЫЕ ГРЁЗЫ",
+      "templateId": "template_color_variant_2026",
+      "fieldData": {
+        "name": "ФИАЛКОВЫЕ ГРЁЗЫ",
+        "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/under-the-raven-wing/images/snow_globe/snowglobe_violets_violet.webp",
+        "productType": "снежный шар",
+        "composition": "",
+        "description": "Фиалки спрятались под стеклом от зимнего ветра, но и не думают переставать цвести. Их маленький заснеженный уголок напоминает: весна всегда найдёт дорогу.",
+        "price": "100500"
+      },
+      "shop": "raven",
+      "id": 1797311000010,
+      "sku": "RV-042",
+      "variants": [
+        {
+          "id": "violet",
+          "label": "Фиолетовый",
+          "hex": "#6660A5",
+          "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/under-the-raven-wing/images/snow_globe/snowglobe_violets_violet.webp"
+        },
+        {
+          "id": "lilac",
+          "label": "Сиреневый",
+          "hex": "#AE8BC5",
+          "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/under-the-raven-wing/images/snow_globe/snowglobe_violets_lilac.webp"
+        },
+        {
+          "id": "white",
+          "label": "Белый",
+          "hex": "#EDE9E7",
+          "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/under-the-raven-wing/images/snow_globe/snowglobe_violets_white.webp"
+        },
+        {
+          "id": "pink",
+          "label": "Розовый",
+          "hex": "#D47E99",
+          "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/under-the-raven-wing/images/snow_globe/snowglobe_violets_pink.webp"
+        }
+      ],
+      "variantKind": "цвет"
+    },
+    {
+      "category": "леденцы christmas fair | 2027",
+      "group": "леденцы",
+      "collection": "christmas fair | 2027",
+      "name": "АССОРТИ «ПРАЗДНИЧНЫЕ НАПИТКИ»",
+      "templateId": "template_1788173914879",
+      "fieldData": {
+        "name": "АССОРТИ «ПРАЗДНИЧНЫЕ НАПИТКИ»",
+        "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/under-the-raven-wing/images/lollipops/LD-032.webp",
+        "productType": "Банка",
+        "composition": "Глинтвейн, детское шампанское, какао, еловый чай, сливочное пиво",
+        "description": "Жестяная баночка с карамельным ассорти из пяти праздничных вкусов: глинтвейн, детское шампанское, какао, еловый чай и сливочное пиво.",
+        "price": ""
+      },
+      "id": 1797420000001,
+      "shop": "raven",
+      "sku": "LD-032"
+    },
+    {
+      "category": "леденцы christmas fair | 2027",
+      "group": "леденцы",
+      "collection": "christmas fair | 2027",
+      "name": "АССОРТИ «ПРАЗДНИЧНЫЕ САЛАТЫ»",
+      "templateId": "template_1788173914879",
+      "fieldData": {
+        "name": "АССОРТИ «ПРАЗДНИЧНЫЕ САЛАТЫ»",
+        "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/under-the-raven-wing/images/lollipops/LD-033.webp",
+        "productType": "Банка",
+        "composition": "Оливье, мимоза, селёдка под шубой, гнездо глухаря, крабовый",
+        "description": "Необычное ассорти леденцов со вкусами праздничных салатов: оливье, мимоза, селёдка под шубой, гнездо глухаря и крабовый. Для смелых дегустаторов.",
+        "price": ""
+      },
+      "id": 1797420000002,
+      "shop": "raven",
+      "sku": "LD-033"
+    },
+    {
+      "category": "леденцы christmas fair | 2027",
+      "group": "леденцы",
+      "collection": "christmas fair | 2027",
+      "name": "СВИСТУЛЬКА-СОВА",
+      "templateId": "template_1788173914879",
+      "fieldData": {
+        "name": "СВИСТУЛЬКА-СОВА",
+        "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/under-the-raven-wing/images/lollipops/LD-034.webp",
+        "productType": "Птичка-свистулька",
+        "composition": "Жжёная карамель",
+        "description": "Карамельная сова-свистулька со вкусом жжёной карамели в праздничной зелёной коробочке.",
+        "price": ""
+      },
+      "id": 1797420000003,
+      "shop": "raven",
+      "sku": "LD-034"
+    },
+    {
+      "category": "леденцы christmas fair | 2027",
+      "group": "леденцы",
+      "collection": "christmas fair | 2027",
+      "name": "СВИСТУЛЬКА-ГОЛУБЬ",
+      "templateId": "template_1788173914879",
+      "fieldData": {
+        "name": "СВИСТУЛЬКА-ГОЛУБЬ",
+        "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/under-the-raven-wing/images/lollipops/LD-035.webp",
+        "productType": "Птичка-свистулька",
+        "composition": "Апельсин и корица",
+        "description": "Карамельная птичка-свистулька с тёплым сочетанием апельсина и корицы в праздничной коробочке.",
+        "price": ""
+      },
+      "id": 1797420000004,
+      "shop": "raven",
+      "sku": "LD-035"
+    },
+    {
+      "category": "леденцы christmas fair | 2027",
+      "group": "леденцы",
+      "collection": "christmas fair | 2027",
+      "name": "СВИСТУЛЬКА-ВОРОН",
+      "templateId": "template_1788173914879",
+      "fieldData": {
+        "name": "СВИСТУЛЬКА-ВОРОН",
+        "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/under-the-raven-wing/images/lollipops/LD-036.webp",
+        "productType": "Птичка-свистулька",
+        "composition": "Малина и зелёный чай",
+        "description": "Карамельный ворон-свистулька со вкусом малины и зелёного чая в нарядной зелёной коробочке.",
+        "price": ""
+      },
+      "id": 1797420000005,
+      "shop": "raven",
+      "sku": "LD-036"
+    },
+    {
+      "category": "леденцы christmas fair | 2027",
+      "group": "леденцы",
+      "collection": "christmas fair | 2027",
+      "name": "СВИСТУЛЬКА-ОРЁЛ",
+      "templateId": "template_1788173914879",
+      "fieldData": {
+        "name": "СВИСТУЛЬКА-ОРЁЛ",
+        "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/under-the-raven-wing/images/lollipops/LD-037.webp",
+        "productType": "Птичка-свистулька",
+        "composition": "Брусника и красный перец",
+        "description": "Карамельный орёл-свистулька с ярким сочетанием брусники и красного перца. Птичка в праздничной коробочке.",
+        "price": ""
+      },
+      "id": 1797420000006,
+      "shop": "raven",
+      "sku": "LD-037"
+    },
+    {
+      "category": "леденцы christmas fair | 2027",
+      "group": "леденцы",
+      "collection": "christmas fair | 2027",
+      "name": "МОРОШКА — ЕЛЬ",
+      "templateId": "template_1788173914879",
+      "fieldData": {
+        "name": "МОРОШКА — ЕЛЬ",
+        "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/under-the-raven-wing/images/lollipops/LD-038.webp",
+        "productType": "Витой леденец",
+        "composition": "Морошка и ель",
+        "description": "Витой янтарный леденец со вкусом морошки и ели в тёмной коробочке с золотистыми ботаническими узорами.",
+        "price": ""
+      },
+      "id": 1797420000007,
+      "shop": "raven",
+      "sku": "LD-038"
+    },
+    {
+      "category": "леденцы christmas fair | 2027",
+      "group": "леденцы",
+      "collection": "christmas fair | 2027",
+      "name": "ГОЛУБИКА — МЯТА",
+      "templateId": "template_1788173914879",
+      "fieldData": {
+        "name": "ГОЛУБИКА — МЯТА",
+        "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/under-the-raven-wing/images/lollipops/LD-039.webp",
+        "productType": "Витой леденец",
+        "composition": "Голубика и мята",
+        "description": "Витой леденец с сочетанием голубики и мяты, аккуратно упакованный в праздничную коробочку.",
+        "price": ""
+      },
+      "id": 1797420000008,
+      "shop": "raven",
+      "sku": "LD-039"
+    },
+    {
+      "category": "леденцы christmas fair | 2027",
+      "group": "леденцы",
+      "collection": "christmas fair | 2027",
+      "name": "ВИШНЯ — ГВОЗДИКА",
+      "templateId": "template_1788173914879",
+      "fieldData": {
+        "name": "ВИШНЯ — ГВОЗДИКА",
+        "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/under-the-raven-wing/images/lollipops/LD-040.webp",
+        "productType": "Витой леденец",
+        "composition": "Вишня и гвоздика",
+        "description": "Витой леденец глубокого вишнёвого оттенка со вкусом вишни и гвоздики в коробочке с растительными мотивами.",
+        "price": ""
+      },
+      "id": 1797420000009,
+      "shop": "raven",
+      "sku": "LD-040"
+    },
+    {
+      "category": "леденцы christmas fair | 2027",
+      "group": "леденцы",
+      "collection": "christmas fair | 2027",
+      "name": "ЛИМОН — ИМБИРЬ",
+      "templateId": "template_1788173914879",
+      "fieldData": {
+        "name": "ЛИМОН — ИМБИРЬ",
+        "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/under-the-raven-wing/images/lollipops/LD-041.webp",
+        "productType": "Витой леденец",
+        "composition": "Лимон и имбирь",
+        "description": "Солнечный витой леденец с сочетанием лимона и имбиря в нарядной тёмной коробочке.",
+        "price": ""
+      },
+      "id": 1797420000010,
+      "shop": "raven",
+      "sku": "LD-041"
     }
   ],
   "templates": [
@@ -4874,6 +5636,133 @@
           }
         }
       }
+    },
+    {
+      "id": "template_color_variant_2026",
+      "name": "Товар с вариантами",
+      "fields": [
+        {
+          "id": "image",
+          "name": "Изображение",
+          "placeholder": "URL картинки",
+          "type": "url",
+          "enabled": true,
+          "required": false,
+          "showInCatalog": true,
+          "showInDelivery": true
+        },
+        {
+          "id": "productType",
+          "name": "Тип товара",
+          "placeholder": "букет, свеча ароматическая...",
+          "type": "text",
+          "enabled": true,
+          "required": false,
+          "showInCatalog": false,
+          "showInDelivery": true
+        },
+        {
+          "id": "composition",
+          "name": "Состав",
+          "placeholder": "розы, лаванда...",
+          "type": "text",
+          "enabled": true,
+          "required": false,
+          "showInCatalog": true,
+          "showInDelivery": true
+        },
+        {
+          "id": "description",
+          "name": "Описание",
+          "placeholder": "Описание товара...",
+          "type": "textarea",
+          "enabled": true,
+          "required": false,
+          "showInCatalog": true,
+          "showInDelivery": true
+        },
+        {
+          "id": "price",
+          "name": "Цена",
+          "placeholder": "45",
+          "type": "number",
+          "enabled": true,
+          "required": false,
+          "showInCatalog": true,
+          "showInDelivery": false
+        },
+        {
+          "id": "label",
+          "name": "Этикетка",
+          "placeholder": "Текст этикетки...",
+          "type": "textarea",
+          "enabled": false,
+          "required": false,
+          "showInCatalog": false,
+          "showInDelivery": true
+        },
+        {
+          "id": "note1",
+          "name": "Примечание 1",
+          "placeholder": "Дополнительная информация...",
+          "type": "textarea",
+          "enabled": false,
+          "required": false,
+          "showInCatalog": false,
+          "showInDelivery": true
+        },
+        {
+          "id": "note2",
+          "name": "Примечание 2",
+          "placeholder": "Дополнительная информация...",
+          "type": "textarea",
+          "enabled": false,
+          "required": false,
+          "showInCatalog": false,
+          "showInDelivery": true
+        }
+      ],
+      "contexts": {
+        "catalog": {
+          "cardTemplate": "[center][width=300][img]{{image}}[/img][/width][/center]\n[center][size=150][b][color=#D6B891]{{name}}[/color][/b][/size]\n[color=#D6B891]•[/color]\n{{description}}\n[/center]"
+        },
+        "delivery_hogsmeade": {
+          "cardTemplate": "[center][width=300][img]{{image}}[/img][/width][/center]\n[size=120][b][color=#8f714a]{{productType}}[/color][/b][/size]\n[center][size=150][b][color=#D6B891]{{name}}[/color][/b][/size]\n[color=#D6B891]•[/color]\n{{description}}\n[/center]"
+        },
+        "delivery_hogwarts": {
+          "cardTemplate": "[center][width=300][img]{{image}}[/img][/width][/center]\n[size=120][b][color=#8f714a]{{productType}}[/color][/b][/size]\n[center][size=150][b][color=#D6B891]{{name}}[/color][/b][/size]\n[color=#D6B891]•[/color]\n{{description}}\n[/center]"
+        }
+      },
+      "deliveryTemplates": {
+        "hogsmeade": {
+          "raven": {
+            "header": "[center][width=600][img]https://raw.githubusercontent.com/raven-hd/hogsmeade/main/under-the-raven-wing/images/branding/delivery-banner.png[/img][/width]\n[width=600]Доставка для {{RECIPIENT}} от {{SENDER}}\n",
+            "note": "[more=ЗАПИСКА][i]{{NOTE}}[/i][/more]\n\n",
+            "productBlock": "{{PRODUCT}}\n\n{{LABEL}}{{NOTE1}}{{NOTE2}}",
+            "footer": "\n[/width][/center]"
+          },
+          "peach": {
+            "header": "[center][width=400][img]https://raw.githubusercontent.com/raven-hd/hogsmeade/main/rich-peach/images/branding/delivery-banner.png[/img][/width]\n[width=600]Доставка для {{RECIPIENT}} от {{SENDER}}\n",
+            "note": "[more=ЗАПИСКА][i]{{NOTE}}[/i][/more]\n\n",
+            "productBlock": "{{PRODUCT}}\n\n{{LABEL}}{{NOTE1}}{{NOTE2}}",
+            "footer": "\n[/width][/center]"
+          }
+        },
+        "hogwarts": {
+          "raven": {
+            "header": "[center][width=600][img]https://raw.githubusercontent.com/raven-hd/hogsmeade/main/under-the-raven-wing/images/branding/delivery-banner.png[/img][/width]\n[width=600]Доставка для {{RECIPIENT}} от {{SENDER}}\n",
+            "note": "[more=ЗАПИСКА][quote][i]{{NOTE}}[/i][/quote][/more]\n\n",
+            "productBlock": "{{PRODUCT}}\n\n{{LABEL}}{{NOTE1}}{{NOTE2}}",
+            "footer": "\n[/width][/center]"
+          },
+          "peach": {
+            "header": "[center][width=400][img]https://raw.githubusercontent.com/raven-hd/hogsmeade/main/rich-peach/images/branding/delivery-banner.png[/img][/width]\n[width=600]Доставка для {{RECIPIENT}} от {{SENDER}}\n",
+            "note": "[more=ЗАПИСКА][quote][i]{{NOTE}}[/i][/quote][/more]\n\n",
+            "productBlock": "{{PRODUCT}}\n\n{{LABEL}}{{NOTE1}}{{NOTE2}}",
+            "footer": "\n[/width][/center]"
+          }
+        }
+      }
     }
   ],
   "deliveryProfiles": [],
@@ -5076,7 +5965,32 @@
       "RV-029": "1797250500001",
       "RV-030": "1797250500002",
       "RV-031": "1797250500003",
-      "RV-032": "1797250500004"
+      "RV-032": "1797250500004",
+      "SV-074": "1797293000001",
+      "SV-075": "1797293000002",
+      "SV-076": "1797293000003",
+      "SV-077": "1797293000004",
+      "SV-078": "1797293000005",
+      "RV-033": "1797311000001",
+      "RV-034": "1797311000002",
+      "RV-035": "1797311000003",
+      "RV-036": "1797311000004",
+      "RV-037": "1797311000005",
+      "RV-038": "1797311000006",
+      "RV-039": "1797311000007",
+      "RV-040": "1797311000008",
+      "RV-041": "1797311000009",
+      "RV-042": "1797311000010",
+      "LD-032": "1797420000001",
+      "LD-033": "1797420000002",
+      "LD-034": "1797420000003",
+      "LD-035": "1797420000004",
+      "LD-036": "1797420000005",
+      "LD-037": "1797420000006",
+      "LD-038": "1797420000007",
+      "LD-039": "1797420000008",
+      "LD-040": "1797420000009",
+      "LD-041": "1797420000010"
     }
   },
   "catalogName": "",
@@ -5084,9 +5998,9 @@
   "settings": {
     "catalogColumns": 5,
     "catalogHeaderEnabled": true,
-    "catalogHeaderEvent": "",
-    "catalogHeaderTitle": "УРБЕЕЕЕЕЕЧ",
-    "catalogHeaderDescription": "",
+    "catalogHeaderEvent": "christmas fair | 2027",
+    "catalogHeaderTitle": "ОГНЯТА",
+    "catalogHeaderDescription": "[size=90][color=#A99B89]КОЛЛЕКЦИЯ ДЕКОРАТИВНЫХ СВЕЧЕЙ[/color][/size]\n\nМаленькие праздничные свечи — «Огнята», каждая со своим зимним настроением и мечтами.\nВсе варианты из коллекции доступны в пяти расцветках: Гриффиндор, Пуффендуй, Когтевран, Слизерин и общешкольный.\n\nПри заказе обязательно указывайте желаемый факультет.\n[size=150][color=#AA5359]●[/color] [color=#C5A65A]●[/color] [color=#6F89B1]●[/color] [color=#61836D]●[/color] [color=#9875B5]●[/color][/size]",
     "paymentAccount": "217"
   }
 }
