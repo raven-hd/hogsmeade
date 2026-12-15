@@ -3179,6 +3179,186 @@
       "collection": "christmas fair | 2027",
       "shop": "raven",
       "sku": "RV-032"
+    },
+    {
+      "category": "свечи christmas fair | 2027",
+      "name": "«МЕЧТАЮ О ТЕПЛЕ»",
+      "templateId": "template_1775659835074",
+      "fieldData": {
+        "name": "«МЕЧТАЮ О ТЕПЛЕ»",
+        "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/under-the-raven-wing/images/candles/ognyata/o4_hd.webp",
+        "productType": "свеча",
+        "description": "Каждый из нас в студеную зимнюю пору мечтает поскорее оказаться дома, а в нашем случае — в общей гостиной у камина и насладиться теплом и звуком потрескивания поленьев. Пусть же эта милая козочка подарит вам частичку тепла!\n\nИмеются расцветки шарфиков в факультетских расцветках, при заказе обязательно указывайте желаемый факультет. Также доступен общешкольный фиолетовый вариант.",
+        "price": "10",
+        "label": ""
+      },
+      "shop": "raven",
+      "id": 1797293000001,
+      "group": "свечи",
+      "collection": "christmas fair | 2027",
+      "sku": "SV-074"
+    },
+    {
+      "category": "свечи christmas fair | 2027",
+      "name": "«МЕЧТАЮ О ПОДАРКЕ»",
+      "templateId": "template_1775659835074",
+      "fieldData": {
+        "name": "«МЕЧТАЮ О ПОДАРКЕ»",
+        "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/under-the-raven-wing/images/candles/ognyata/o3_hd.webp",
+        "productType": "свеча",
+        "description": "Если есть повод для подарка, то не упустите его, а если просто спонтанно, то ещё лучше! Хоть эта свеча и кажется маленькой, зато она дарит большое количество приятных эмоций, потому что просто так!\n\nИмеются расцветки подарочных коробок в факультетских расцветках, при заказе обязательно указывайте желаемый факультет. Также доступен общешкольный фиолетовый вариант.",
+        "price": "10",
+        "label": ""
+      },
+      "shop": "raven",
+      "id": 1797293000002,
+      "group": "свечи",
+      "collection": "christmas fair | 2027",
+      "sku": "SV-075"
+    },
+    {
+      "category": "свечи christmas fair | 2027",
+      "name": "«МЕЧТАЮ О ПРАЗДНИКЕ»",
+      "templateId": "template_1775659835074",
+      "fieldData": {
+        "name": "«МЕЧТАЮ О ПРАЗДНИКЕ»",
+        "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/under-the-raven-wing/images/candles/ognyata/o1_hd.webp",
+        "productType": "свеча",
+        "description": "Веселье, танцы, конфетти и поздравления с наступающим Новым годом до утра — что может быть лучше? Эта свеча в виде козочки напомнит вам, что праздник уже не за горами и вообще «Праздник к нам приходит, праздник к нам приходит!»\n\nИмеются расцветки бантов в факультетских расцветках, при заказе обязательно указывайте желаемый факультет. Также доступен общешкольный фиолетовый вариант.",
+        "price": "10",
+        "label": ""
+      },
+      "shop": "raven",
+      "id": 1797293000003,
+      "group": "свечи",
+      "collection": "christmas fair | 2027",
+      "sku": "SV-076"
+    },
+    {
+      "category": "свечи christmas fair | 2027",
+      "name": "«МЕЧТАЮ О РОЖДЕСТВЕНСКОЙ ЕЛИ»",
+      "templateId": "template_1775659835074",
+      "fieldData": {
+        "name": "«МЕЧТАЮ О РОЖДЕСТВЕНСКОЙ ЕЛИ»",
+        "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/under-the-raven-wing/images/candles/ognyata/o5_hd.webp",
+        "productType": "свеча",
+        "description": "Если в доме есть украшенная гирляндами, дождиком и ёлочными игрушками рождественская ель, то это плюс вайб к Happy New Year! А если нет ели, это не беда, прелестная свеча с этим праздничным деревом поможет передать то самое чувство предстоящего праздника.\n\nИмеются украшения на рождественской ели в факультетских расцветках, при заказе обязательно указывайте желаемый факультет. Также доступен общешкольный фиолетовый вариант.",
+        "price": "10",
+        "label": ""
+      },
+      "shop": "raven",
+      "id": 1797293000004,
+      "group": "свечи",
+      "collection": "christmas fair | 2027",
+      "sku": "SV-077"
+    },
+    {
+      "category": "свечи christmas fair | 2027",
+      "name": "«МЕЧТАЮ О ЧУДЕ»",
+      "templateId": "template_1775659835074",
+      "fieldData": {
+        "name": "«МЕЧТАЮ О ЧУДЕ»",
+        "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/under-the-raven-wing/images/candles/ognyata/o2_hd.webp",
+        "productType": "свеча",
+        "description": "Слышите? Что это? Это бой курантов, а это значит, что пришла пора загадывать желание! Самое главное — искренне верить, и чудо обязательно случится.\n\nИмеются рождественские веночки в факультетских расцветках, при заказе обязательно указывайте желаемый факультет. Также доступен общешкольный фиолетовый вариант.",
+        "price": "10",
+        "label": ""
+      },
+      "shop": "raven",
+      "id": 1797293000005,
+      "group": "свечи",
+      "collection": "christmas fair | 2027",
+      "sku": "SV-078"
+    },
+    {
+      "category": "игрушки christmas fair | 2027",
+      "group": "игрушки",
+      "collection": "christmas fair | 2027",
+      "name": "«А Я — ЯБЛОКО, ВИШУ ВЫСОКО, ГЛЯЖУ ДАЛЕКО»",
+      "templateId": "template_1788173914879",
+      "fieldData": {
+        "name": "«А Я — ЯБЛОКО, ВИШУ ВЫСОКО, ГЛЯЖУ ДАЛЕКО»",
+        "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/under-the-raven-wing/images/toys/fruktokozy/fk_1.webp",
+        "productType": "ёлочная игрушка",
+        "composition": "",
+        "description": "Эта очаровательная козочка, словно сорванная прямо с ветки, одета в яркий костюмчик спелого яблока. Идеальный выбор для тех, кто ценит классику с игривым акцентом.",
+        "price": "100500"
+      },
+      "shop": "raven",
+      "id": 1797311000001,
+      "sku": "RV-033"
+    },
+    {
+      "category": "игрушки christmas fair | 2027",
+      "group": "игрушки",
+      "collection": "christmas fair | 2027",
+      "name": "«А Я — ПОМЕЛО КУШАЙ СМЕЛО»",
+      "templateId": "template_1788173914879",
+      "fieldData": {
+        "name": "«А Я — ПОМЕЛО КУШАЙ СМЕЛО»",
+        "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/under-the-raven-wing/images/toys/fruktokozy/fk_2.webp",
+        "productType": "ёлочная игрушка",
+        "composition": "",
+        "description": "Эта жизнерадостная козочка приоделась в костюмчик сочного помело, которое готово подарить заряд бодрости и хорошего настроения. Идеальный выбор для создания атмосферы праздника и веселья.",
+        "price": "100500"
+      },
+      "shop": "raven",
+      "id": 1797311000002,
+      "sku": "RV-034"
+    },
+    {
+      "category": "игрушки christmas fair | 2027",
+      "group": "игрушки",
+      "collection": "christmas fair | 2027",
+      "name": "«А Я — ПИТАХАЙЯ, ИЗ ДРАКОНЬЕГО КРАЯ»",
+      "templateId": "template_1788173914879",
+      "fieldData": {
+        "name": "«А Я — ПИТАХАЙЯ, ИЗ ДРАКОНЬЕГО КРАЯ»",
+        "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/under-the-raven-wing/images/toys/fruktokozy/fk_3.webp",
+        "productType": "ёлочная игрушка",
+        "composition": "",
+        "description": "Удивите всех этой экзотической козочкой, одетой в костюмчик драконьего фрукта! Эта игрушка станет настоящим украшением вашей ёлки и добавит нотку тропического волшебства.",
+        "price": "100500"
+      },
+      "shop": "raven",
+      "id": 1797311000003,
+      "sku": "RV-035"
+    },
+    {
+      "category": "игрушки christmas fair | 2027",
+      "group": "игрушки",
+      "collection": "christmas fair | 2027",
+      "name": "«А Я — ЧЕРНИКА, НА ЦВЕТ МОЙ ПОСМОТРИ-КА!»",
+      "templateId": "template_1788173914879",
+      "fieldData": {
+        "name": "«А Я — ЧЕРНИКА, НА ЦВЕТ МОЙ ПОСМОТРИ-КА!»",
+        "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/under-the-raven-wing/images/toys/fruktokozy/fk_5.webp",
+        "productType": "ёлочная игрушка",
+        "composition": "",
+        "description": "Погрузитесь в атмосферу летнего леса с этой милой козочкой в костюмчике спелой черники. Эта игрушка привнесет в ваш дом нотку таинственности и природной красоты.",
+        "price": "100500"
+      },
+      "shop": "raven",
+      "id": 1797311000004,
+      "sku": "RV-036"
+    },
+    {
+      "category": "игрушки christmas fair | 2027",
+      "group": "игрушки",
+      "collection": "christmas fair | 2027",
+      "name": "«А Я — ПЕРСИК, ВКУСНЕНЬКИЙ, КАК КЕКСИК»",
+      "templateId": "template_1788173914879",
+      "fieldData": {
+        "name": "«А Я — ПЕРСИК, ВКУСНЕНЬКИЙ, КАК КЕКСИК»",
+        "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/under-the-raven-wing/images/toys/fruktokozy/fk_4.webp",
+        "productType": "ёлочная игрушка",
+        "composition": "",
+        "description": "Нежность и тепло – вот что излучает эта козочка в бархатистом персиковом костюмчике. Эта игрушка подарит вашему дому уют и легкое, радостное настроение.",
+        "price": "100500"
+      },
+      "shop": "raven",
+      "id": 1797311000005,
+      "sku": "RV-037"
     }
   ],
   "templates": [
@@ -5076,7 +5256,17 @@
       "RV-029": "1797250500001",
       "RV-030": "1797250500002",
       "RV-031": "1797250500003",
-      "RV-032": "1797250500004"
+      "RV-032": "1797250500004",
+      "SV-074": "1797293000001",
+      "SV-075": "1797293000002",
+      "SV-076": "1797293000003",
+      "SV-077": "1797293000004",
+      "SV-078": "1797293000005",
+      "RV-033": "1797311000001",
+      "RV-034": "1797311000002",
+      "RV-035": "1797311000003",
+      "RV-036": "1797311000004",
+      "RV-037": "1797311000005"
     }
   },
   "catalogName": "",
@@ -5084,9 +5274,9 @@
   "settings": {
     "catalogColumns": 5,
     "catalogHeaderEnabled": true,
-    "catalogHeaderEvent": "",
-    "catalogHeaderTitle": "УРБЕЕЕЕЕЕЧ",
-    "catalogHeaderDescription": "",
+    "catalogHeaderEvent": "christmas fair | 2027",
+    "catalogHeaderTitle": "ОГНЯТА",
+    "catalogHeaderDescription": "[size=90][color=#A99B89]КОЛЛЕКЦИЯ ДЕКОРАТИВНЫХ СВЕЧЕЙ[/color][/size]\n\nМаленькие праздничные свечи — «Огнята», каждая со своим зимним настроением и мечтами.\nВсе варианты из коллекции доступны в пяти расцветках: Гриффиндор, Пуффендуй, Когтевран, Слизерин и общешкольный.\n\nПри заказе обязательно указывайте желаемый факультет.\n[size=150][color=#AA5359]●[/color] [color=#C5A65A]●[/color] [color=#6F89B1]●[/color] [color=#61836D]●[/color] [color=#9875B5]●[/color][/size]",
     "paymentAccount": "217"
   }
 }
