@@ -1,30 +1,30 @@
 // Даты и изображения текущего сезона. Пути image — относительно папки сезона.
 window.RICH_PEACH_COLLECTION = {
-  "startDate": "2026-12-15",
+  "startDate": "2026-12-16",
   "storageKey": "rich-peach-winter-2026-v1:",
   "entries": [
     {
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "title": "Ягодная вязь",
       "image": "puzzles/2026-12-15.webp"
     },
     {
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "title": "Звезда у камина",
       "image": "puzzles/2026-12-16.webp"
     },
     {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "title": "Розовый переполох",
       "image": "puzzles/2026-12-17.webp"
     },
     {
-      "date": "2026-12-18",
+      "date": "2026-12-19",
       "title": "Еловый экспресс",
       "image": "puzzles/2026-12-18.webp"
     },
     {
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "title": "Декабрьская питахайя",
       "image": "puzzles/2026-12-19.webp"
     }
