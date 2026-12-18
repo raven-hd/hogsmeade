@@ -554,12 +554,14 @@ function generatePieces(seed){let r=seeded(seed),vertices=Array.from({length:ROW
   }
 }
 function boardSize(){const b=canvas.getBoundingClientRect(),a=Math.max(.22,Math.min(5,b.width/Math.max(1,b.height)));if(a>=1.55){H=1000;W=Math.round(H*a);}else if(a>=1){W=1550;H=Math.round(W/a);}else{W=1120;H=Math.round(W/a);}}
-function scatter(seed){groups=pieces.map(p=>({ids:[p.id],x:0,y:0}));arrangeSingles(true,seeded(seed),true);}
-function arrangeSingles(shuffle,r=Math.random,all=false){
+function scatter(seed){groups=pieces.map(p=>({ids:[p.id],x:0,y:0}));arrangeSingles(false,seeded(seed),true);}
+function arrangeSingles(separateEdges=false,r=Math.random,all=false){
   const singles=groups.filter(g=>g.ids.length===1&&(all||visible(g))),others=groups.filter(g=>!singles.includes(g));
   if(!singles.length)return;
-  if(shuffle){for(let i=singles.length-1;i>0;i--){let k=Math.floor(r()*(i+1));[singles[i],singles[k]]=[singles[k],singles[i]];}}
-  else singles.sort((a,b)=>Number(pieces[b.ids[0]].edge)-Number(pieces[a.ids[0]].edge)||a.ids[0]-b.ids[0]);
+  // Every layout must randomize identities, never reveal the source-image order.
+  for(let i=singles.length-1;i>0;i--){const k=Math.floor(r()*(i+1));[singles[i],singles[k]]=[singles[k],singles[i]];}
+  // Tidy separates edge pieces from interior pieces, keeping each category shuffled.
+  if(separateEdges)singles.sort((a,b)=>Number(pieces[b.ids[0]].edge)-Number(pieces[a.ids[0]].edge));
   // Use cells larger than every real contour, with a small gap for shadows.
   const half=Math.ceil(Math.max(...pieces.flatMap(p=>[p.x+S/2-p.extent.minX,p.extent.maxX-p.x-S/2,p.y+S/2-p.extent.minY,p.extent.maxY-p.y-S/2])))+4,pitch=2*half+5;
   let slots=[];
@@ -633,7 +635,7 @@ function clampGroup(g,screen=false){const b=bounds(g),margin=12;let l=margin,t=m
   if(screen&&view.scale>0){const pad=6/view.scale;let vl=Math.max(l,-view.x/view.scale+pad),vr=Math.min(r,(dims.w-view.x)/view.scale-pad),vt=Math.max(t,-view.y/view.scale+pad),vb=Math.min(bt,(dims.h-view.y)/view.scale-pad);if(vr-vl>=b.maxX-b.minX){l=vl;r=vr;}if(vb-vt>=b.maxY-b.minY){t=vt;bt=vb;}}
   g.x=Math.max(l-b.minX,Math.min(r-b.maxX,g.x));g.y=Math.max(t-b.minY,Math.min(bt-b.maxY,g.y));}
 function clampView(){const axis=(offset,size,world)=>{const span=world*view.scale;return span<=size?(size-span)/2:Math.min(0,Math.max(size-span,offset));};view.x=axis(view.x,dims.w,W);view.y=axis(view.y,dims.h,H);}
-function relocateGroups(oldW,oldH){for(const g of groups){const b=bounds(g),cx=(b.minX+b.maxX)/2,cy=(b.minY+b.maxY)/2;g.x=(g.x+cx)*W/oldW-cx;g.y=(g.y+cy)*H/oldH-cy;clampGroup(g);}if(completed){const g=groups[0];g.x=(W-IW)/2;g.y=(H-IH)/2;}else arrangeSingles(false,seeded((current?.id||1)*874+3),true);}
+function relocateGroups(oldW,oldH){for(const g of groups){const b=bounds(g),cx=(b.minX+b.maxX)/2,cy=(b.minY+b.maxY)/2;g.x=(g.x+cx)*W/oldW-cx;g.y=(g.y+cy)*H/oldH-cy;clampGroup(g);}if(completed){const g=groups[0];g.x=(W-IW)/2;g.y=(H-IH)/2;}else arrangeSingles(false,Math.random,true);}
 
 function updateProgress(){let links=N-groups.length,pct=completed?100:Math.round(links/(N-1)*100);$('progressText').textContent=pct+'%';$('progressBar').style.width=pct+'%';$('compactProgress').textContent=pct+'%';$('progressBar').parentElement.setAttribute('aria-valuenow',String(pct));}
 function finish(){if(completed||groups.length!==1)return;stopClock();let at=Date.now();completed={at,reward:rewardAt(current,at)};edgeOnly=false;$('edges').classList.remove('active');$('edges').setAttribute('aria-pressed','false');let g=groups[0];g.x=(W-IW)/2;g.y=(H-IH)/2;save();updateProgress();render();showResult(true);}
@@ -662,7 +664,7 @@ canvas.addEventListener('pointerup',endPointer);canvas.addEventListener('pointer
 $('hand').onclick=()=>{cancelHeld();setHand(!handMode);};canvas.addEventListener('pointerdown',()=>{if(document.activeElement?.tagName==='BUTTON')document.activeElement.blur();});
 window.addEventListener('keydown',e=>{if(!current)return;if(e.code==='Escape'){cancelHeld();return;}if(e.code==='Space'&&!['BUTTON','INPUT','TEXTAREA'].includes(document.activeElement?.tagName)){e.preventDefault();spaceDown=true;cursor();}});
 window.addEventListener('keyup',e=>{if(e.code==='Space'){spaceDown=false;cursor();}});window.addEventListener('blur',()=>{spaceDown=false;cursor();});
-function distribute(shuffle){if(completed)return;cancelHeld();arrangeSingles(shuffle,Math.random,true);edgeOnly=false;$('edges').classList.remove('active');$('edges').setAttribute('aria-pressed','false');fit();save();if(matchMedia('(max-width:1150px)').matches||document.fullscreenElement)setGameMenu(false);showToast(shuffle?'Свободные детали перемешаны':'Свободные детали разложены');}
+function distribute(shuffle){if(completed)return;cancelHeld();arrangeSingles(!shuffle,Math.random,true);edgeOnly=false;$('edges').classList.remove('active');$('edges').setAttribute('aria-pressed','false');fit();save();if(matchMedia('(max-width:1150px)').matches||document.fullscreenElement)setGameMenu(false);showToast(shuffle?'Свободные детали перемешаны':'Свободные детали разложены');}
 function formatTime(ms){let s=Math.floor(ms/1000);return `${Math.floor(s/60)}:${String(s%60).padStart(2,'0')}`}
 function showResult(fresh=false){
   $('resultCard').dataset.mode=fresh?'new':'view';
