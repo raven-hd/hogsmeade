@@ -1690,6 +1690,651 @@
       "shop": "peach",
       "id": 1796943416301,
       "sku": "CV-053"
+    },
+    {
+      "category": "Цветочные сборы Christmas Fair | 2027",
+      "group": "Цветочные сборы",
+      "collection": "Christmas Fair | 2027",
+      "name": "ÉTOILE DE NOËL · MINI",
+      "templateId": "template_color_variant_2026",
+      "fieldData": {
+        "name": "ÉTOILE DE NOËL · MINI",
+        "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/rich-peach/images/christmas-2027/poinsettia_mini_%D0%B0%D0%BB%D0%B0%D1%8F.webp",
+        "productType": "комнатное растение",
+        "composition": "пуансеттия",
+        "description": "Миниатюрная рождественская звезда — очаровательное дополнение к праздничному интерьеру. Компактная и нарядная, она прекрасно устроится на письменном столе, прикроватной тумбочке или небольшом подоконнике.",
+        "price": "15",
+        "note1": "Блейк Эллингтон"
+      },
+      "shop": "peach",
+      "id": 1797700000065,
+      "sku": "BK-065",
+      "variants": [
+        {
+          "id": "v1",
+          "label": "Алая",
+          "hex": "#C32636",
+          "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/rich-peach/images/christmas-2027/poinsettia_mini_%D0%B0%D0%BB%D0%B0%D1%8F.webp"
+        },
+        {
+          "id": "v2",
+          "label": "Винная",
+          "hex": "#76253F",
+          "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/rich-peach/images/christmas-2027/poinsettia_mini_%D0%B2%D0%B8%D0%BD%D0%BD%D0%B0%D1%8F.webp"
+        },
+        {
+          "id": "v3",
+          "label": "Крапчатая",
+          "hex": "#C96C7E",
+          "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/rich-peach/images/christmas-2027/poinsettia_mini_%D0%BA%D1%80%D0%B0%D0%BF%D1%87%D0%B0%D1%82%D0%B0%D1%8F.webp"
+        },
+        {
+          "id": "v4",
+          "label": "Лимонная",
+          "hex": "#E7DE91",
+          "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/rich-peach/images/christmas-2027/poinsettia_mini_%D0%BB%D0%B8%D0%BC%D0%BE%D0%BD%D0%BD%D0%B0%D1%8F.webp"
+        },
+        {
+          "id": "v5",
+          "label": "Молочная",
+          "hex": "#F3E9D5",
+          "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/rich-peach/images/christmas-2027/poinsettia_mini_%D0%BC%D0%BE%D0%BB%D0%BE%D1%87%D0%BD%D0%B0%D1%8F.webp"
+        },
+        {
+          "id": "v6",
+          "label": "Мраморная",
+          "hex": "#D7B5B6",
+          "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/rich-peach/images/christmas-2027/poinsettia_mini_%D0%BC%D1%80%D0%B0%D0%BC%D0%BE%D1%80%D0%BD%D0%B0%D1%8F.webp"
+        },
+        {
+          "id": "v7",
+          "label": "Персиковая",
+          "hex": "#E8A88F",
+          "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/rich-peach/images/christmas-2027/poinsettia_mini_%D0%BF%D0%B5%D1%80%D1%81%D0%B8%D0%BA%D0%BE%D0%B2%D0%B0%D1%8F.webp"
+        },
+        {
+          "id": "v8",
+          "label": "Пудровая",
+          "hex": "#D9A6B7",
+          "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/rich-peach/images/christmas-2027/poinsettia_mini_%D0%BF%D1%83%D0%B4%D1%80%D0%BE%D0%B2%D0%B0%D1%8F.webp"
+        },
+        {
+          "id": "v9",
+          "label": "Салатовая",
+          "hex": "#B7CC83",
+          "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/rich-peach/images/christmas-2027/poinsettia_mini_%D1%81%D0%B0%D0%BB%D0%B0%D1%82%D0%BE%D0%B2%D0%B0%D1%8F.webp"
+        }
+      ],
+      "variantKind": "цвет"
+    },
+    {
+      "category": "Цветочные сборы Christmas Fair | 2027",
+      "group": "Цветочные сборы",
+      "collection": "Christmas Fair | 2027",
+      "name": "ÉTOILE DE NOËL · GRAND",
+      "templateId": "template_color_variant_2026",
+      "fieldData": {
+        "name": "ÉTOILE DE NOËL · GRAND",
+        "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/rich-peach/images/christmas-2027/poinsettia_grand_%D0%B0%D0%BB%D0%B0%D1%8F.webp",
+        "productType": "комнатное растение",
+        "composition": "пуансеттия",
+        "description": "Роскошная пуансеттия с пышной кроной и крупными звездами ярких прицветников. Эффектное украшение рождественского интерьера, которое прекрасно смотрится и в окружении праздничного декора, и совершенно самостоятельно.",
+        "price": "30",
+        "note1": "Блейк Эллингтон"
+      },
+      "shop": "peach",
+      "id": 1797700000066,
+      "sku": "BK-066",
+      "variants": [
+        {
+          "id": "v1",
+          "label": "Алая",
+          "hex": "#C32636",
+          "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/rich-peach/images/christmas-2027/poinsettia_grand_%D0%B0%D0%BB%D0%B0%D1%8F.webp"
+        },
+        {
+          "id": "v2",
+          "label": "Винная",
+          "hex": "#76253F",
+          "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/rich-peach/images/christmas-2027/poinsettia_grand_%D0%B2%D0%B8%D0%BD%D0%BD%D0%B0%D1%8F.webp"
+        },
+        {
+          "id": "v3",
+          "label": "Крапчатая",
+          "hex": "#C96C7E",
+          "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/rich-peach/images/christmas-2027/poinsettia_grand_%D0%BA%D1%80%D0%B0%D0%BF%D1%87%D0%B0%D1%82%D0%B0%D1%8F.webp"
+        },
+        {
+          "id": "v4",
+          "label": "Лимонная",
+          "hex": "#E7DE91",
+          "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/rich-peach/images/christmas-2027/poinsettia_grand_%D0%BB%D0%B8%D0%BC%D0%BE%D0%BD%D0%BD%D0%B0%D1%8F.webp"
+        },
+        {
+          "id": "v5",
+          "label": "Молочная",
+          "hex": "#F3E9D5",
+          "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/rich-peach/images/christmas-2027/poinsettia_grand_%D0%BC%D0%BE%D0%BB%D0%BE%D1%87%D0%BD%D0%B0%D1%8F.webp"
+        },
+        {
+          "id": "v6",
+          "label": "Мраморная",
+          "hex": "#D7B5B6",
+          "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/rich-peach/images/christmas-2027/poinsettia_grand_%D0%BC%D1%80%D0%B0%D0%BC%D0%BE%D1%80%D0%BD%D0%B0%D1%8F.webp"
+        },
+        {
+          "id": "v7",
+          "label": "Персиковая",
+          "hex": "#E8A88F",
+          "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/rich-peach/images/christmas-2027/poinsettia_grand_%D0%BF%D0%B5%D1%80%D1%81%D0%B8%D0%BA%D0%BE%D0%B2%D0%B0%D1%8F.webp"
+        },
+        {
+          "id": "v8",
+          "label": "Пудровая",
+          "hex": "#D9A6B7",
+          "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/rich-peach/images/christmas-2027/poinsettia_grand_%D0%BF%D1%83%D0%B4%D1%80%D0%BE%D0%B2%D0%B0%D1%8F.webp"
+        },
+        {
+          "id": "v9",
+          "label": "Салатовая",
+          "hex": "#B7CC83",
+          "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/rich-peach/images/christmas-2027/poinsettia_grand_%D1%81%D0%B0%D0%BB%D0%B0%D1%82%D0%BE%D0%B2%D0%B0%D1%8F.webp"
+        }
+      ],
+      "variantKind": "цвет"
+    },
+    {
+      "category": "Цветочные сборы Christmas Fair | 2027",
+      "group": "Цветочные сборы",
+      "collection": "Christmas Fair | 2027",
+      "name": "BELLE DE NOËL · CLASSIQUE",
+      "templateId": "template_color_variant_2026",
+      "fieldData": {
+        "name": "BELLE DE NOËL · CLASSIQUE",
+        "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/rich-peach/images/christmas-2027/amaryllis_%D0%B0%D0%B1%D1%80%D0%B8%D0%BA%D0%BE%D1%81%D0%BE%D0%B2%D1%8B%D0%B9.webp",
+        "productType": "комнатное растение",
+        "composition": "амариллис",
+        "description": "Крупные цветы на высоких стройных цветоносах придают амариллису особую элегантность. Настоящая зимняя красавица, которая привнесет в рождественские праздники немного торжественности и изящества.",
+        "price": "25",
+        "note1": "Блейк Эллингтон"
+      },
+      "shop": "peach",
+      "id": 1797700000067,
+      "sku": "BK-067",
+      "variants": [
+        {
+          "id": "v1",
+          "label": "Абрикосовый",
+          "hex": "#ECA783",
+          "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/rich-peach/images/christmas-2027/amaryllis_%D0%B0%D0%B1%D1%80%D0%B8%D0%BA%D0%BE%D1%81%D0%BE%D0%B2%D1%8B%D0%B9.webp"
+        },
+        {
+          "id": "v2",
+          "label": "Бело-розовый",
+          "hex": "#EBCBD5",
+          "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/rich-peach/images/christmas-2027/amaryllis_%D0%B1%D0%B5%D0%BB%D0%BE-%D1%80%D0%BE%D0%B7%D0%BE%D0%B2%D1%8B%D0%B9.webp"
+        },
+        {
+          "id": "v3",
+          "label": "Белый с каймой",
+          "hex": "#F3EDE4",
+          "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/rich-peach/images/christmas-2027/amaryllis_%D0%B1%D0%B5%D0%BB%D1%8B%D0%B9%20%D1%81%20%D0%BA%D0%B0%D0%B9%D0%BC%D0%BE%D0%B9.webp"
+        },
+        {
+          "id": "v4",
+          "label": "Винный",
+          "hex": "#79283F",
+          "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/rich-peach/images/christmas-2027/amaryllis_%D0%B2%D0%B8%D0%BD%D0%BD%D1%8B%D0%B9.webp"
+        },
+        {
+          "id": "v5",
+          "label": "Лимонно-салатовый",
+          "hex": "#D5DE94",
+          "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/rich-peach/images/christmas-2027/amaryllis_%D0%BB%D0%B8%D0%BC%D0%BE%D0%BD%D0%BD%D0%BE%D1%81%D0%B0%D0%BB%D0%B0%D1%82%D0%BE%D0%B2%D1%8B%D0%B9.webp"
+        }
+      ],
+      "variantKind": "цвет"
+    },
+    {
+      "category": "Цветочные сборы Christmas Fair | 2027",
+      "group": "Цветочные сборы",
+      "collection": "Christmas Fair | 2027",
+      "name": "BELLE DE NOËL · DOUBLE",
+      "templateId": "template_color_variant_2026",
+      "fieldData": {
+        "name": "BELLE DE NOËL · DOUBLE",
+        "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/rich-peach/images/christmas-2027/amaryllis_%D0%BC%D0%B0%D1%85%D1%80%D0%BE%D0%B2%D1%8B%D0%B9_%D0%B0%D0%BB%D1%8B%D0%B9.webp",
+        "productType": "комнатное растение",
+        "composition": "амариллис махровый",
+        "description": "Многочисленные лепестки складываются в великолепные объемные цветы, напоминающие пышные бальные платья. Изысканная разновидность амариллиса для тех, кому в праздничные дни хочется немного больше роскоши.",
+        "price": "35",
+        "note1": "Блейк Эллингтон"
+      },
+      "shop": "peach",
+      "id": 1797700000068,
+      "sku": "BK-068",
+      "variants": [
+        {
+          "id": "v1",
+          "label": "Алый",
+          "hex": "#C32636",
+          "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/rich-peach/images/christmas-2027/amaryllis_%D0%BC%D0%B0%D1%85%D1%80%D0%BE%D0%B2%D1%8B%D0%B9_%D0%B0%D0%BB%D1%8B%D0%B9.webp"
+        },
+        {
+          "id": "v2",
+          "label": "Бело-красный",
+          "hex": "#D46A73",
+          "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/rich-peach/images/christmas-2027/amaryllis_%D0%BC%D0%B0%D1%85%D1%80%D0%BE%D0%B2%D1%8B%D0%B9_%D0%B1%D0%B5%D0%BB%D0%BE%D0%BA%D1%80%D0%B0%D1%81%D0%BD%D1%8B%D0%B9.webp"
+        },
+        {
+          "id": "v3",
+          "label": "Белый",
+          "hex": "#F9F7EF",
+          "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/rich-peach/images/christmas-2027/amaryllis_%D0%BC%D0%B0%D1%85%D1%80%D0%BE%D0%B2%D1%8B%D0%B9_%D0%B1%D0%B5%D0%BB%D1%8B%D0%B9.webp"
+        },
+        {
+          "id": "v4",
+          "label": "Малиновый",
+          "hex": "#BA3466",
+          "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/rich-peach/images/christmas-2027/amaryllis_%D0%BC%D0%B0%D1%85%D1%80%D0%BE%D0%B2%D1%8B%D0%B9_%D0%BC%D0%B0%D0%BB%D0%B8%D0%BD%D0%BE%D0%B2%D1%8B%D0%B9.webp"
+        },
+        {
+          "id": "v5",
+          "label": "Розовый",
+          "hex": "#E6A0B6",
+          "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/rich-peach/images/christmas-2027/amaryllis_%D0%BC%D0%B0%D1%85%D1%80%D0%BE%D0%B2%D1%8B%D0%B9_%D1%80%D0%BE%D0%B7%D0%BE%D0%B2%D1%8B%D0%B9.webp"
+        },
+        {
+          "id": "v6",
+          "label": "Мраморный",
+          "hex": "#D9B3BD",
+          "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/rich-peach/images/christmas-2027/amaryllis_%D1%80%D0%BE%D0%B7%D0%BE%D0%B2%D1%8B%D0%B9%20%D0%BC%D1%80%D0%B0%D0%BC%D0%BE%D1%80.webp"
+        }
+      ],
+      "variantKind": "цвет"
+    },
+    {
+      "category": "Цветочные сборы Christmas Fair | 2027",
+      "group": "Цветочные сборы",
+      "collection": "Christmas Fair | 2027",
+      "name": "ROUGE DE NOËL",
+      "templateId": "template_peach_christmas_plain_2027",
+      "fieldData": {
+        "name": "ROUGE DE NOËL",
+        "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/rich-peach/images/christmas-2027/Fleur%20de%20No%C3%ABl_%D0%B0%D0%BB%D0%B0%D1%8F.webp",
+        "productType": "цветочная композиция",
+        "composition": "алые розы, красные гвоздики, хвойные ветви",
+        "description": "Россыпь алых цветов среди темной хвои создает выразительную и торжественную композицию. Для тех, кто предпочитает насыщенные краски и классическую рождественскую роскошь.",
+        "price": "45",
+        "note1": "Блейк Эллингтон"
+      },
+      "shop": "peach",
+      "id": 1797700000069,
+      "sku": "BK-069",
+      "series": "NOËL EN FLEURS"
+    },
+    {
+      "category": "Цветочные сборы Christmas Fair | 2027",
+      "group": "Цветочные сборы",
+      "collection": "Christmas Fair | 2027",
+      "name": "NEIGE ÉTERNELLE",
+      "templateId": "template_peach_christmas_plain_2027",
+      "fieldData": {
+        "name": "NEIGE ÉTERNELLE",
+        "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/rich-peach/images/christmas-2027/Fleur%20de%20No%C3%ABl_%D0%B1%D0%B5%D0%BB%D0%BE%D1%81%D0%BD%D0%B5%D0%B6%D0%BD%D0%B0%D1%8F.webp",
+        "productType": "цветочная композиция",
+        "composition": "белые розы, гвоздики, гипсофила, эвкалипт, хвойные ветви",
+        "description": "Белоснежные цветы и серебристая зелень словно припорошены первым зимним снегом. Нежная композиция для светлого, уютного рождественского интерьера.",
+        "price": "45",
+        "note1": "Блейк Эллингтон"
+      },
+      "shop": "peach",
+      "id": 1797700000070,
+      "sku": "BK-070",
+      "series": "NOËL EN FLEURS"
+    },
+    {
+      "category": "Цветочные сборы Christmas Fair | 2027",
+      "group": "Цветочные сборы",
+      "collection": "Christmas Fair | 2027",
+      "name": "NUIT DE RUBIS",
+      "templateId": "template_peach_christmas_plain_2027",
+      "fieldData": {
+        "name": "NUIT DE RUBIS",
+        "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/rich-peach/images/christmas-2027/Fleur%20de%20No%C3%ABl_%D0%B2%D0%B8%D0%BD%D0%BD%D0%B0%D1%8F.webp",
+        "productType": "цветочная композиция",
+        "composition": "бордовые розы, винные гвоздики, хвойные ветви, декоративные жемчужины",
+        "description": "Глубокие винные оттенки и мерцающие жемчужные акценты придают композиции особую выразительность. Особенно эффектно такая елочка будет смотреться в мягком вечернем освещении.",
+        "price": "50",
+        "note1": "Блейк Эллингтон"
+      },
+      "shop": "peach",
+      "id": 1797700000071,
+      "sku": "BK-071",
+      "series": "NOËL EN FLEURS"
+    },
+    {
+      "category": "Цветочные сборы Christmas Fair | 2027",
+      "group": "Цветочные сборы",
+      "collection": "Christmas Fair | 2027",
+      "name": "CHAMPAGNE",
+      "templateId": "template_peach_christmas_plain_2027",
+      "fieldData": {
+        "name": "CHAMPAGNE",
+        "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/rich-peach/images/christmas-2027/Fleur%20de%20No%C3%ABl_%D0%B7%D0%BE%D0%BB%D0%BE%D1%82%D0%B8%D1%81%D0%B0%D1%8F.webp",
+        "productType": "цветочная композиция",
+        "composition": "кремовые и персиковые розы, кустовые розы, эвкалипт, декоративные золотистые веточки",
+        "description": "Теплые оттенки шампанского, сливок и золота складываются в изысканную праздничную композицию. Элегантное украшение для рождественского ужина.",
+        "price": "50",
+        "note1": "Блейк Эллингтон"
+      },
+      "shop": "peach",
+      "id": 1797700000072,
+      "sku": "BK-072",
+      "series": "NOËL EN FLEURS"
+    },
+    {
+      "category": "Цветочные сборы Christmas Fair | 2027",
+      "group": "Цветочные сборы",
+      "collection": "Christmas Fair | 2027",
+      "name": "ÉMERAUDE",
+      "templateId": "template_peach_christmas_plain_2027",
+      "fieldData": {
+        "name": "ÉMERAUDE",
+        "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/rich-peach/images/christmas-2027/Fleur%20de%20No%C3%ABl_%D0%B8%D0%B7%D1%83%D0%BC%D1%80%D1%83%D0%B4%D0%BD%D0%B0%D1%8F.webp",
+        "productType": "цветочная композиция",
+        "composition": "зеленые розы, гортензии, зеленые хризантемы, хвойные ветви",
+        "description": "Монохромная композиция, раскрывающая все богатство зеленой палитры. От нежных салатовых лепестков до глубоких хвойных оттенков — сама природа позаботилась о ее праздничном наряде.",
+        "price": "45",
+        "note1": "Блейк Эллингтон"
+      },
+      "shop": "peach",
+      "id": 1797700000073,
+      "sku": "BK-073",
+      "series": "NOËL EN FLEURS"
+    },
+    {
+      "category": "Цветочные сборы Christmas Fair | 2027",
+      "group": "Цветочные сборы",
+      "collection": "Christmas Fair | 2027",
+      "name": "ZESTE D'HIVER",
+      "templateId": "template_peach_christmas_plain_2027",
+      "fieldData": {
+        "name": "ZESTE D'HIVER",
+        "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/rich-peach/images/christmas-2027/Fleur%20de%20No%C3%ABl_%D0%BB%D0%B0%D0%B9%D0%BC%D0%BE%D0%B2%D0%B0%D1%8F.webp",
+        "productType": "цветочная композиция",
+        "composition": "зеленые розы, кремовые кустовые розы, зеленые орхидеи, декоративная зелень",
+        "description": "Свежая лаймовая палитра с теплыми кремовыми акцентами привносит в зимний интерьер немного весеннего настроения. Легкая, жизнерадостная и совершенно нетипичная рождественская елочка.",
+        "price": "40",
+        "note1": "Блейк Эллингтон"
+      },
+      "shop": "peach",
+      "id": 1797700000074,
+      "sku": "BK-074",
+      "series": "NOËL EN FLEURS"
+    },
+    {
+      "category": "Цветочные сборы Christmas Fair | 2027",
+      "group": "Цветочные сборы",
+      "collection": "Christmas Fair | 2027",
+      "name": "FORÊT ENCHANTÉE",
+      "templateId": "template_peach_christmas_plain_2027",
+      "fieldData": {
+        "name": "FORÊT ENCHANTÉE",
+        "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/rich-peach/images/christmas-2027/Fleur%20de%20No%C3%ABl_%D0%BB%D0%B5%D1%81%D0%BD%D0%B0%D1%8F.webp",
+        "productType": "цветочная композиция",
+        "composition": "папоротник, хвойные ветви, зеленые орхидеи, декоративная зелень, мелкие белые цветы",
+        "description": "Словно маленький уголок волшебного леса, перенесенный в праздничную гостиную. Обилие зелени и естественные линии делают эту композицию особенно привлекательной для любителей природного декора.",
+        "price": "35",
+        "note1": "Блейк Эллингтон"
+      },
+      "shop": "peach",
+      "id": 1797700000075,
+      "sku": "BK-075",
+      "series": "NOËL EN FLEURS"
+    },
+    {
+      "category": "Цветочные сборы Christmas Fair | 2027",
+      "group": "Цветочные сборы",
+      "collection": "Christmas Fair | 2027",
+      "name": "GIVRE",
+      "templateId": "template_peach_christmas_plain_2027",
+      "fieldData": {
+        "name": "GIVRE",
+        "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/rich-peach/images/christmas-2027/Fleur%20de%20No%C3%ABl_%D0%BC%D0%BE%D1%80%D0%BE%D0%B7%D0%BD%D0%B0%D1%8F.webp",
+        "productType": "цветочная композиция",
+        "composition": "белые розы, гвоздики, голубая ель, серебристая декоративная зелень",
+        "description": "Холодные голубоватые оттенки хвои и белоснежные цветы напоминают о морозном зимнем утре. Сдержанная и утонченная композиция с настоящим северным характером.",
+        "price": "45",
+        "note1": "Блейк Эллингтон"
+      },
+      "shop": "peach",
+      "id": 1797700000076,
+      "sku": "BK-076",
+      "series": "NOËL EN FLEURS"
+    },
+    {
+      "category": "Цветочные сборы Christmas Fair | 2027",
+      "group": "Цветочные сборы",
+      "collection": "Christmas Fair | 2027",
+      "name": "ROSE POUDRÉE",
+      "templateId": "template_peach_christmas_plain_2027",
+      "fieldData": {
+        "name": "ROSE POUDRÉE",
+        "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/rich-peach/images/christmas-2027/Fleur%20de%20No%C3%ABl_%D0%BF%D1%83%D0%B4%D1%80%D0%BE%D0%B2%D0%B0%D1%8F.webp",
+        "productType": "цветочная композиция",
+        "composition": "пудровые розы, розовые гвоздики, гипсофила, эвкалипт, хвойные ветви",
+        "description": "Мягкие розовые оттенки, воздушные соцветия и приглушенная зелень создают удивительно нежный рождественский образ. Для праздника в пастельных тонах.",
+        "price": "45",
+        "note1": "Блейк Эллингтон"
+      },
+      "shop": "peach",
+      "id": 1797700000077,
+      "sku": "BK-077",
+      "series": "NOËL EN FLEURS"
+    },
+    {
+      "category": "Цветочные сборы Christmas Fair | 2027",
+      "group": "Цветочные сборы",
+      "collection": "Christmas Fair | 2027",
+      "name": "TRADITION DE NOËL",
+      "templateId": "template_peach_christmas_plain_2027",
+      "fieldData": {
+        "name": "TRADITION DE NOËL",
+        "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/rich-peach/images/christmas-2027/Fleur%20de%20No%C3%ABl_%D1%80%D0%BE%D0%B6%D0%B4%D0%B5%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D1%81%D0%BA%D0%B0%D1%8F.webp",
+        "productType": "цветочная композиция",
+        "composition": "красные розы, белые гвоздики, хвойные ветви",
+        "description": "Красный, белый и зеленый — три цвета, без которых трудно представить классическое Рождество. Нарядная цветочная елочка, объединяющая традиционную праздничную палитру и современную флористику.",
+        "price": "45",
+        "note1": "Блейк Эллингтон"
+      },
+      "shop": "peach",
+      "id": 1797700000078,
+      "sku": "BK-078",
+      "series": "NOËL EN FLEURS"
+    },
+    {
+      "category": "Цветочные сборы Christmas Fair | 2027",
+      "group": "Цветочные сборы",
+      "collection": "Christmas Fair | 2027",
+      "name": "JARDIN DE SAUGE",
+      "templateId": "template_peach_christmas_plain_2027",
+      "fieldData": {
+        "name": "JARDIN DE SAUGE",
+        "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/rich-peach/images/christmas-2027/Fleur%20de%20No%C3%ABl_%D1%88%D0%B0%D0%BB%D1%84%D0%B5%D0%B9%D0%BD%D0%B0%D1%8F.webp",
+        "productType": "цветочная композиция",
+        "composition": "зеленые орхидеи, кремовые кустовые розы, зеленые гортензии, эвкалипт",
+        "description": "Приглушенные шалфейные оттенки в сочетании с кремовыми бутонами создают спокойную, гармоничную композицию. Идеальный выбор для ценителей естественной красоты и ненавязчивого праздничного декора.",
+        "price": "40",
+        "note1": "Блейк Эллингтон"
+      },
+      "shop": "peach",
+      "id": 1797700000079,
+      "sku": "BK-079",
+      "series": "NOËL EN FLEURS"
+    },
+    {
+      "category": "Цветочные сборы Christmas Fair | 2027",
+      "group": "Цветочные сборы",
+      "collection": "Christmas Fair | 2027",
+      "name": "SOUS LE GUI · MINI",
+      "templateId": "template_peach_christmas_plain_2027",
+      "fieldData": {
+        "name": "SOUS LE GUI · MINI",
+        "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/rich-peach/images/christmas-2027/mistletoe_littlekiss.webp",
+        "productType": "подвесная растительная композиция",
+        "composition": "омела, красная бархатная лента",
+        "description": "Небольшой пучок омелы с алым бантом — очаровательная рождественская деталь, способная превратить даже самый скромный дверной проем в особенное место.",
+        "price": "5",
+        "note1": "Блейк Эллингтон"
+      },
+      "shop": "peach",
+      "id": 1797700000080,
+      "sku": "BK-080"
+    },
+    {
+      "category": "Цветочные сборы Christmas Fair | 2027",
+      "group": "Цветочные сборы",
+      "collection": "Christmas Fair | 2027",
+      "name": "SOUS LE GUI · CLASSIQUE",
+      "templateId": "template_peach_christmas_plain_2027",
+      "fieldData": {
+        "name": "SOUS LE GUI · CLASSIQUE",
+        "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/rich-peach/images/christmas-2027/mistletoe_evergreen.webp",
+        "productType": "подвесная растительная композиция",
+        "composition": "омела, зеленая бархатная лента",
+        "description": "Классический рождественский пучок омелы с жемчужно-белыми ягодами и бархатной лентой глубокого зеленого оттенка. Традиционное украшение для тех, кто ценит естественную красоту и старинные обычаи.",
+        "price": "10",
+        "note1": "Блейк Эллингтон"
+      },
+      "shop": "peach",
+      "id": 1797700000081,
+      "sku": "BK-081"
+    },
+    {
+      "category": "Цветочные сборы Christmas Fair | 2027",
+      "group": "Цветочные сборы",
+      "collection": "Christmas Fair | 2027",
+      "name": "SOUS LE GUI · GRAND",
+      "templateId": "template_peach_christmas_plain_2027",
+      "fieldData": {
+        "name": "SOUS LE GUI · GRAND",
+        "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/rich-peach/images/christmas-2027/mistletoe_goldenkiss.webp",
+        "productType": "подвесная растительная композиция",
+        "composition": "омела, атласная лента цвета шампанского",
+        "description": "Роскошная охапка омелы с обилием белых ягод, перевязанная широким атласным бантом. Самодостаточное праздничное украшение, достойное парадной гостиной или главного входа в дом.",
+        "price": "15",
+        "note1": "Блейк Эллингтон"
+      },
+      "shop": "peach",
+      "id": 1797700000082,
+      "sku": "BK-082"
+    },
+    {
+      "category": "Цветочные сборы Christmas Fair | 2027",
+      "group": "Цветочные сборы",
+      "collection": "Christmas Fair | 2027",
+      "name": "HOUX DE NOËL",
+      "templateId": "template_color_variant_2026",
+      "fieldData": {
+        "name": "HOUX DE NOËL",
+        "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/rich-peach/images/christmas-2027/holly_classic.webp",
+        "productType": "декоративная растительная композиция",
+        "composition": "падуб",
+        "description": "Глянцевые листья и яркие ягоды падуба — неотъемлемая часть классического английского Рождества. Традиционное зимнее украшение, которое никогда не выходит из моды и прекрасно сочетается с еловыми гирляндами, венками и праздничными свечами.",
+        "price": "15",
+        "note1": "Блейк Эллингтон"
+      },
+      "shop": "peach",
+      "id": 1797700000083,
+      "sku": "BK-083",
+      "variants": [
+        {
+          "id": "v1",
+          "label": "Классик",
+          "hex": "#B32D3B",
+          "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/rich-peach/images/christmas-2027/holly_classic.webp"
+        },
+        {
+          "id": "v2",
+          "label": "Голд",
+          "hex": "#D5AD54",
+          "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/rich-peach/images/christmas-2027/holly_gold.webp"
+        }
+      ],
+      "variantKind": "сорт"
+    },
+    {
+      "category": "Цветочные сборы Christmas Fair | 2027",
+      "group": "Цветочные сборы",
+      "collection": "Christmas Fair | 2027",
+      "name": "SOLEIL D'HIVER",
+      "templateId": "template_color_variant_2026",
+      "fieldData": {
+        "name": "SOLEIL D'HIVER",
+        "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/rich-peach/images/christmas-2027/lemon.webp",
+        "productType": "комнатное плодовое растение",
+        "composition": "лимонное дерево",
+        "description": "Маленький кусочек солнечного Средиземноморья посреди зимы. Изящное лимонное деревце с глянцевой листвой и яркими плодами наполнит интерьер свежими красками и напомнит о теплых летних днях.",
+        "price": "35",
+        "note1": "Блейк Эллингтон"
+      },
+      "shop": "peach",
+      "id": 1797700000084,
+      "sku": "BK-084",
+      "variants": [
+        {
+          "id": "v1",
+          "label": "Классик",
+          "hex": "#E7C64C",
+          "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/rich-peach/images/christmas-2027/lemon.webp"
+        },
+        {
+          "id": "v2",
+          "label": "Пестролистный",
+          "hex": "#77945B",
+          "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/rich-peach/images/christmas-2027/lemon_%20marble.webp"
+        }
+      ],
+      "variantKind": "сорт"
+    },
+    {
+      "category": "Цветочные сборы Christmas Fair | 2027",
+      "group": "Цветочные сборы",
+      "collection": "Christmas Fair | 2027",
+      "name": "OR DE NOËL",
+      "templateId": "template_peach_christmas_plain_2027",
+      "fieldData": {
+        "name": "OR DE NOËL",
+        "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/rich-peach/images/christmas-2027/orange.webp",
+        "productType": "комнатное плодовое растение",
+        "composition": "апельсиновое дерево",
+        "description": "Золотистые апельсины среди густой зелени напоминают маленькие елочные шары. Нарядное цитрусовое деревце станет прекрасным рождественским подарком, который продолжит радовать своего обладателя и после окончания праздников.",
+        "price": "35",
+        "note1": "Блейк Эллингтон"
+      },
+      "shop": "peach",
+      "id": 1797700000085,
+      "sku": "BK-085"
+    },
+    {
+      "category": "Цветочные сборы Christmas Fair | 2027",
+      "group": "Цветочные сборы",
+      "collection": "Christmas Fair | 2027",
+      "name": "CONFETTIS D'OR",
+      "templateId": "template_peach_christmas_plain_2027",
+      "fieldData": {
+        "name": "CONFETTIS D'OR",
+        "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/rich-peach/images/christmas-2027/Gemini_Generated_Image_c7c00b2b25c8c036-Photoroom.webp",
+        "productType": "комнатное плодовое растение",
+        "composition": "кумкват",
+        "description": "Россыпь миниатюрных оранжевых плодов среди изумрудной листвы напоминает праздничное конфетти. Компактное цитрусовое деревце с необычными плодами, которые можно есть прямо с кожурой, станет очаровательным украшением домашнего сада.",
+        "price": "30",
+        "note1": "Блейк Эллингтон"
+      },
+      "shop": "peach",
+      "id": 1797700000086,
+      "sku": "BK-086"
     }
   ],
   "templates": [
@@ -2745,6 +3390,318 @@
         "baseTemplateId": "template_1788173914879",
         "reason": "definition absent in supplied template export; fields inferred from original product data"
       }
+    },
+    {
+      "id": "template_color_variant_2026",
+      "name": "Рождественские цветы",
+      "fields": [
+        {
+          "id": "image",
+          "name": "Изображение",
+          "placeholder": "URL картинки",
+          "type": "url",
+          "enabled": true,
+          "required": false,
+          "showInCatalog": true,
+          "showInDelivery": true
+        },
+        {
+          "id": "productType",
+          "name": "Тип товара",
+          "placeholder": "букет, свеча ароматическая...",
+          "type": "text",
+          "enabled": true,
+          "required": false,
+          "showInCatalog": true,
+          "showInDelivery": true
+        },
+        {
+          "id": "composition",
+          "name": "Состав",
+          "placeholder": "розы, лаванда...",
+          "type": "text",
+          "enabled": true,
+          "required": false,
+          "showInCatalog": true,
+          "showInDelivery": true
+        },
+        {
+          "id": "description",
+          "name": "Описание",
+          "placeholder": "Описание товара...",
+          "type": "textarea",
+          "enabled": true,
+          "required": false,
+          "showInCatalog": true,
+          "showInDelivery": true
+        },
+        {
+          "id": "price",
+          "name": "Цена",
+          "placeholder": "45",
+          "type": "number",
+          "enabled": true,
+          "required": false,
+          "showInCatalog": true,
+          "showInDelivery": false
+        },
+        {
+          "id": "label",
+          "name": "Этикетка",
+          "placeholder": "Текст этикетки...",
+          "type": "textarea",
+          "enabled": false,
+          "required": false,
+          "showInCatalog": false,
+          "showInDelivery": true
+        },
+        {
+          "id": "note1",
+          "name": "Флорист",
+          "placeholder": "Дополнительная информация...",
+          "type": "text",
+          "enabled": true,
+          "required": false,
+          "showInCatalog": false,
+          "showInDelivery": false
+        },
+        {
+          "id": "note2",
+          "name": "Примечание 2",
+          "placeholder": "Дополнительная информация...",
+          "type": "textarea",
+          "enabled": false,
+          "required": false,
+          "showInCatalog": false,
+          "showInDelivery": true
+        }
+      ],
+      "contexts": {
+        "catalog": {
+          "cardTemplate": "[center][width=250][img]{{image}}[/img][/width]\n[size=150][b][color=#D6B891]{{name}}[/color][/b][/size]\n[size=85]{{productType}}[/size]\n[size=85][color=#A1817E]{{composition}}[/color][/size]\n[color=#D6B891]•[/color]\n{{description}}\n[b]{{price}} галлеонов[/b][/center]",
+          "optionalFields": {}
+        },
+        "delivery_hogsmeade": {
+          "cardTemplate": "[center][width=300][img]{{image}}[/img][/width][/center]\n[size=120][b][color=#8f714a]{{productType}}[/color][/b][/size]\n[center][size=150][b][color=#D6B891]{{name}}[/color][/b][/size]\n[size=85][color=#A1817E]{{composition}}[/color][/size]\n[color=#D6B891]•[/color]\n{{description}}\n[/center]",
+          "optionalFields": {
+            "label": {
+              "enabled": false,
+              "template": "[center][width=450][more=ЭТИКЕТКА][justify]{{label}}[/justify][/more][/width][/center]"
+            },
+            "note1": {
+              "enabled": false,
+              "template": "[color=#D6B891]•[/color] [size=85][color=#A1817E]\n[b]{{note1}}[/b][/color][/size]"
+            },
+            "note2": {
+              "enabled": false,
+              "template": "[color=#D6B891]•[/color] [size=85][color=#A1817E]\n{{note2}}[/color][/size]"
+            }
+          }
+        },
+        "delivery_hogwarts": {
+          "cardTemplate": "[center][width=300][img]{{image}}[/img][/width][/center]\n[size=120][b][color=#8f714a]{{productType}}[/color][/b][/size]\n[center][size=150][b][color=#D6B891]{{name}}[/color][/b][/size]\n[size=85][color=#A1817E]{{composition}}[/color][/size]\n[color=#D6B891]•[/color]\n{{description}}\n[/center]",
+          "optionalFields": {
+            "label": {
+              "enabled": false,
+              "template": "[center][width=450][more=ЭТИКЕТКА][justify]{{label}}[/justify][/more][/width][/center]"
+            },
+            "note1": {
+              "enabled": false,
+              "template": "[color=#D6B891]•[/color] [size=85][color=#A1817E]\n[b]{{note1}}[/b][/color][/size]"
+            },
+            "note2": {
+              "enabled": false,
+              "template": "[color=#D6B891]•[/color] [size=85][color=#A1817E]\n{{note2}}[/color][/size]"
+            }
+          }
+        }
+      },
+      "deliveryTemplates": {
+        "hogsmeade": {
+          "raven": {
+            "header": "[center][width=600][img]https://raw.githubusercontent.com/raven-hd/hogsmeade/main/under-the-raven-wing/images/branding/delivery-banner.png[/img][/width]\n[width=600]Доставка для {{RECIPIENT}} от {{SENDER}}\n",
+            "note": "[more=ЗАПИСКА][i]{{NOTE}}[/i][/more]\n\n",
+            "productBlock": "{{PRODUCT}}\n\n{{LABEL}}{{NOTE1}}{{NOTE2}}",
+            "footer": "\n[/width][/center]"
+          },
+          "peach": {
+            "header": "[center][width=400][img]https://raw.githubusercontent.com/raven-hd/hogsmeade/main/rich-peach/images/branding/delivery-banner.png[/img][/width]\n[width=600]Доставка для {{RECIPIENT}} от {{SENDER}}\n",
+            "note": "[more=ЗАПИСКА][i]{{NOTE}}[/i][/more]\n\n",
+            "productBlock": "{{PRODUCT}}\n\n{{LABEL}}{{NOTE1}}{{NOTE2}}",
+            "footer": "\n[/width][/center]"
+          }
+        },
+        "hogwarts": {
+          "raven": {
+            "header": "[center][width=600][img]https://raw.githubusercontent.com/raven-hd/hogsmeade/main/under-the-raven-wing/images/branding/delivery-banner.png[/img][/width]\n[width=600]Доставка для {{RECIPIENT}} от {{SENDER}}\n",
+            "note": "[more=ЗАПИСКА][quote][i]{{NOTE}}[/i][/quote][/more]\n\n",
+            "productBlock": "{{PRODUCT}}\n\n{{LABEL}}{{NOTE1}}{{NOTE2}}",
+            "footer": "\n[/width][/center]"
+          },
+          "peach": {
+            "header": "[center][width=400][img]https://raw.githubusercontent.com/raven-hd/hogsmeade/main/rich-peach/images/branding/delivery-banner.png[/img][/width]\n[width=600]Доставка для {{RECIPIENT}} от {{SENDER}}\n",
+            "note": "[more=ЗАПИСКА][quote][i]{{NOTE}}[/i][/quote][/more]\n\n",
+            "productBlock": "{{PRODUCT}}\n\n{{LABEL}}{{NOTE1}}{{NOTE2}}",
+            "footer": "\n[/width][/center]"
+          }
+        }
+      }
+    },
+    {
+      "id": "template_peach_christmas_plain_2027",
+      "name": "Рождественские композиции",
+      "fields": [
+        {
+          "id": "image",
+          "name": "Изображение",
+          "placeholder": "URL картинки",
+          "type": "url",
+          "enabled": true,
+          "required": false,
+          "showInCatalog": true,
+          "showInDelivery": true
+        },
+        {
+          "id": "productType",
+          "name": "Тип товара",
+          "placeholder": "букет, свеча ароматическая...",
+          "type": "text",
+          "enabled": true,
+          "required": false,
+          "showInCatalog": true,
+          "showInDelivery": true
+        },
+        {
+          "id": "composition",
+          "name": "Состав",
+          "placeholder": "розы, лаванда...",
+          "type": "text",
+          "enabled": true,
+          "required": false,
+          "showInCatalog": true,
+          "showInDelivery": true
+        },
+        {
+          "id": "description",
+          "name": "Описание",
+          "placeholder": "Описание товара...",
+          "type": "textarea",
+          "enabled": true,
+          "required": false,
+          "showInCatalog": true,
+          "showInDelivery": true
+        },
+        {
+          "id": "price",
+          "name": "Цена",
+          "placeholder": "45",
+          "type": "number",
+          "enabled": true,
+          "required": false,
+          "showInCatalog": true,
+          "showInDelivery": false
+        },
+        {
+          "id": "label",
+          "name": "Этикетка",
+          "placeholder": "Текст этикетки...",
+          "type": "textarea",
+          "enabled": false,
+          "required": false,
+          "showInCatalog": false,
+          "showInDelivery": true
+        },
+        {
+          "id": "note1",
+          "name": "Флорист",
+          "placeholder": "Дополнительная информация...",
+          "type": "text",
+          "enabled": true,
+          "required": false,
+          "showInCatalog": false,
+          "showInDelivery": false
+        },
+        {
+          "id": "note2",
+          "name": "Примечание 2",
+          "placeholder": "Дополнительная информация...",
+          "type": "textarea",
+          "enabled": false,
+          "required": false,
+          "showInCatalog": false,
+          "showInDelivery": true
+        }
+      ],
+      "contexts": {
+        "catalog": {
+          "cardTemplate": "[center][width=250][img]{{image}}[/img][/width]\n[size=150][b][color=#D6B891]{{name}}[/color][/b][/size]\n[size=85]{{productType}}[/size]\n[size=85][color=#A1817E]{{composition}}[/color][/size]\n[color=#D6B891]•[/color]\n{{description}}\n[b]{{price}} галлеонов[/b][/center]",
+          "optionalFields": {}
+        },
+        "delivery_hogsmeade": {
+          "cardTemplate": "[center][width=300][img]{{image}}[/img][/width][/center]\n[size=120][b][color=#8f714a]{{productType}}[/color][/b][/size]\n[center][size=150][b][color=#D6B891]{{name}}[/color][/b][/size]\n[size=85][color=#A1817E]{{composition}}[/color][/size]\n[color=#D6B891]•[/color]\n{{description}}\n[/center]",
+          "optionalFields": {
+            "label": {
+              "enabled": false,
+              "template": "[center][width=450][more=ЭТИКЕТКА][justify]{{label}}[/justify][/more][/width][/center]"
+            },
+            "note1": {
+              "enabled": false,
+              "template": "[color=#D6B891]•[/color] [size=85][color=#A1817E]\n[b]{{note1}}[/b][/color][/size]"
+            },
+            "note2": {
+              "enabled": false,
+              "template": "[color=#D6B891]•[/color] [size=85][color=#A1817E]\n{{note2}}[/color][/size]"
+            }
+          }
+        },
+        "delivery_hogwarts": {
+          "cardTemplate": "[center][width=300][img]{{image}}[/img][/width][/center]\n[size=120][b][color=#8f714a]{{productType}}[/color][/b][/size]\n[center][size=150][b][color=#D6B891]{{name}}[/color][/b][/size]\n[size=85][color=#A1817E]{{composition}}[/color][/size]\n[color=#D6B891]•[/color]\n{{description}}\n[/center]",
+          "optionalFields": {
+            "label": {
+              "enabled": false,
+              "template": "[center][width=450][more=ЭТИКЕТКА][justify]{{label}}[/justify][/more][/width][/center]"
+            },
+            "note1": {
+              "enabled": false,
+              "template": "[color=#D6B891]•[/color] [size=85][color=#A1817E]\n[b]{{note1}}[/b][/color][/size]"
+            },
+            "note2": {
+              "enabled": false,
+              "template": "[color=#D6B891]•[/color] [size=85][color=#A1817E]\n{{note2}}[/color][/size]"
+            }
+          }
+        }
+      },
+      "deliveryTemplates": {
+        "hogsmeade": {
+          "raven": {
+            "header": "[center][width=600][img]https://raw.githubusercontent.com/raven-hd/hogsmeade/main/under-the-raven-wing/images/branding/delivery-banner.png[/img][/width]\n[width=600]Доставка для {{RECIPIENT}} от {{SENDER}}\n",
+            "note": "[more=ЗАПИСКА][i]{{NOTE}}[/i][/more]\n\n",
+            "productBlock": "{{PRODUCT}}\n\n{{LABEL}}{{NOTE1}}{{NOTE2}}",
+            "footer": "\n[/width][/center]"
+          },
+          "peach": {
+            "header": "[center][width=400][img]https://raw.githubusercontent.com/raven-hd/hogsmeade/main/rich-peach/images/branding/delivery-banner.png[/img][/width]\n[width=600]Доставка для {{RECIPIENT}} от {{SENDER}}\n",
+            "note": "[more=ЗАПИСКА][i]{{NOTE}}[/i][/more]\n\n",
+            "productBlock": "{{PRODUCT}}\n\n{{LABEL}}{{NOTE1}}{{NOTE2}}",
+            "footer": "\n[/width][/center]"
+          }
+        },
+        "hogwarts": {
+          "raven": {
+            "header": "[center][width=600][img]https://raw.githubusercontent.com/raven-hd/hogsmeade/main/under-the-raven-wing/images/branding/delivery-banner.png[/img][/width]\n[width=600]Доставка для {{RECIPIENT}} от {{SENDER}}\n",
+            "note": "[more=ЗАПИСКА][quote][i]{{NOTE}}[/i][/quote][/more]\n\n",
+            "productBlock": "{{PRODUCT}}\n\n{{LABEL}}{{NOTE1}}{{NOTE2}}",
+            "footer": "\n[/width][/center]"
+          },
+          "peach": {
+            "header": "[center][width=400][img]https://raw.githubusercontent.com/raven-hd/hogsmeade/main/rich-peach/images/branding/delivery-banner.png[/img][/width]\n[width=600]Доставка для {{RECIPIENT}} от {{SENDER}}\n",
+            "note": "[more=ЗАПИСКА][quote][i]{{NOTE}}[/i][/quote][/more]\n\n",
+            "productBlock": "{{PRODUCT}}\n\n{{LABEL}}{{NOTE1}}{{NOTE2}}",
+            "footer": "\n[/width][/center]"
+          }
+        }
+      }
     }
   ],
   "deliveryProfiles": [],
@@ -2867,7 +3824,29 @@
       "CV-050": "1796942218587",
       "CV-051": "1796942767208",
       "CV-052": "1796943043826",
-      "CV-053": "1796943416301"
+      "CV-053": "1796943416301",
+      "BK-065": "1797700000065",
+      "BK-066": "1797700000066",
+      "BK-067": "1797700000067",
+      "BK-068": "1797700000068",
+      "BK-069": "1797700000069",
+      "BK-070": "1797700000070",
+      "BK-071": "1797700000071",
+      "BK-072": "1797700000072",
+      "BK-073": "1797700000073",
+      "BK-074": "1797700000074",
+      "BK-075": "1797700000075",
+      "BK-076": "1797700000076",
+      "BK-077": "1797700000077",
+      "BK-078": "1797700000078",
+      "BK-079": "1797700000079",
+      "BK-080": "1797700000080",
+      "BK-081": "1797700000081",
+      "BK-082": "1797700000082",
+      "BK-083": "1797700000083",
+      "BK-084": "1797700000084",
+      "BK-085": "1797700000085",
+      "BK-086": "1797700000086"
     }
   },
   "catalogName": "",
