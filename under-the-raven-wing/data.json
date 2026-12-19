@@ -3766,15 +3766,15 @@
       "category": "леденцы christmas fair | 2027",
       "group": "леденцы",
       "collection": "christmas fair | 2027",
-      "name": "АССОРТИ «ПРАЗДНИЧНЫЕ НАПИТКИ»",
+      "name": "«АССОРТИ «ПРАЗДНИЧНЫЕ НАПИТКИ»",
       "templateId": "template_1788173914879",
       "fieldData": {
-        "name": "АССОРТИ «ПРАЗДНИЧНЫЕ НАПИТКИ»",
+        "name": "«АССОРТИ «ПРАЗДНИЧНЫЕ НАПИТКИ»",
         "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/under-the-raven-wing/images/lollipops/LD-032.webp",
         "productType": "Банка",
         "composition": "Глинтвейн, детское шампанское, какао, еловый чай, сливочное пиво",
         "description": "Жестяная баночка с карамельным ассорти из пяти праздничных вкусов: глинтвейн, детское шампанское, какао, еловый чай и сливочное пиво.",
-        "price": ""
+        "price": "20"
       },
       "id": 1797420000001,
       "shop": "raven",
@@ -3784,15 +3784,15 @@
       "category": "леденцы christmas fair | 2027",
       "group": "леденцы",
       "collection": "christmas fair | 2027",
-      "name": "АССОРТИ «ПРАЗДНИЧНЫЕ САЛАТЫ»",
+      "name": "«АССОРТИ «ПРАЗДНИЧНЫЕ САЛАТЫ»",
       "templateId": "template_1788173914879",
       "fieldData": {
-        "name": "АССОРТИ «ПРАЗДНИЧНЫЕ САЛАТЫ»",
+        "name": "«АССОРТИ «ПРАЗДНИЧНЫЕ САЛАТЫ»",
         "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/under-the-raven-wing/images/lollipops/LD-033.webp",
         "productType": "Банка",
         "composition": "Оливье, мимоза, селёдка под шубой, гнездо глухаря, крабовый",
         "description": "Необычное ассорти леденцов со вкусами праздничных салатов: оливье, мимоза, селёдка под шубой, гнездо глухаря и крабовый. Для смелых дегустаторов.",
-        "price": ""
+        "price": "20"
       },
       "id": 1797420000002,
       "shop": "raven",
@@ -3802,15 +3802,15 @@
       "category": "леденцы christmas fair | 2027",
       "group": "леденцы",
       "collection": "christmas fair | 2027",
-      "name": "СВИСТУЛЬКА-СОВА",
+      "name": "«СВИСТУЛЬКА-СОВА»",
       "templateId": "template_1788173914879",
       "fieldData": {
-        "name": "СВИСТУЛЬКА-СОВА",
+        "name": "«СВИСТУЛЬКА-СОВА»",
         "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/under-the-raven-wing/images/lollipops/LD-034.webp",
         "productType": "Птичка-свистулька",
         "composition": "Жжёная карамель",
         "description": "Карамельная сова-свистулька со вкусом жжёной карамели в праздничной зелёной коробочке.",
-        "price": ""
+        "price": "10"
       },
       "id": 1797420000003,
       "shop": "raven",
@@ -3820,15 +3820,15 @@
       "category": "леденцы christmas fair | 2027",
       "group": "леденцы",
       "collection": "christmas fair | 2027",
-      "name": "СВИСТУЛЬКА-ГОЛУБЬ",
+      "name": "«СВИСТУЛЬКА-ГОЛУБЬ»",
       "templateId": "template_1788173914879",
       "fieldData": {
-        "name": "СВИСТУЛЬКА-ГОЛУБЬ",
+        "name": "«СВИСТУЛЬКА-ГОЛУБЬ»",
         "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/under-the-raven-wing/images/lollipops/LD-035.webp",
         "productType": "Птичка-свистулька",
         "composition": "Апельсин и корица",
         "description": "Карамельная птичка-свистулька с тёплым сочетанием апельсина и корицы в праздничной коробочке.",
-        "price": ""
+        "price": "10"
       },
       "id": 1797420000004,
       "shop": "raven",
@@ -3838,15 +3838,15 @@
       "category": "леденцы christmas fair | 2027",
       "group": "леденцы",
       "collection": "christmas fair | 2027",
-      "name": "СВИСТУЛЬКА-ВОРОН",
+      "name": "«СВИСТУЛЬКА-ВОРОН»",
       "templateId": "template_1788173914879",
       "fieldData": {
-        "name": "СВИСТУЛЬКА-ВОРОН",
+        "name": "«СВИСТУЛЬКА-ВОРОН»",
         "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/under-the-raven-wing/images/lollipops/LD-036.webp",
         "productType": "Птичка-свистулька",
         "composition": "Малина и зелёный чай",
         "description": "Карамельный ворон-свистулька со вкусом малины и зелёного чая в нарядной зелёной коробочке.",
-        "price": ""
+        "price": "10"
       },
       "id": 1797420000005,
       "shop": "raven",
@@ -3856,15 +3856,15 @@
       "category": "леденцы christmas fair | 2027",
       "group": "леденцы",
       "collection": "christmas fair | 2027",
-      "name": "СВИСТУЛЬКА-ОРЁЛ",
+      "name": "«СВИСТУЛЬКА-ОРЁЛ»",
       "templateId": "template_1788173914879",
       "fieldData": {
-        "name": "СВИСТУЛЬКА-ОРЁЛ",
+        "name": "«СВИСТУЛЬКА-ОРЁЛ»",
         "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/under-the-raven-wing/images/lollipops/LD-037.webp",
         "productType": "Птичка-свистулька",
         "composition": "Брусника и красный перец",
         "description": "Карамельный орёл-свистулька с ярким сочетанием брусники и красного перца. Птичка в праздничной коробочке.",
-        "price": ""
+        "price": "10"
       },
       "id": 1797420000006,
       "shop": "raven",
@@ -3874,15 +3874,15 @@
       "category": "леденцы christmas fair | 2027",
       "group": "леденцы",
       "collection": "christmas fair | 2027",
-      "name": "МОРОШКА — ЕЛЬ",
+      "name": "«МОРОШКА — ЕЛЬ»",
       "templateId": "template_1788173914879",
       "fieldData": {
-        "name": "МОРОШКА — ЕЛЬ",
+        "name": "«МОРОШКА — ЕЛЬ»",
         "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/under-the-raven-wing/images/lollipops/LD-038.webp",
         "productType": "Витой леденец",
         "composition": "Морошка и ель",
         "description": "Витой янтарный леденец со вкусом морошки и ели в тёмной коробочке с золотистыми ботаническими узорами.",
-        "price": ""
+        "price": "10"
       },
       "id": 1797420000007,
       "shop": "raven",
@@ -3892,15 +3892,15 @@
       "category": "леденцы christmas fair | 2027",
       "group": "леденцы",
       "collection": "christmas fair | 2027",
-      "name": "ГОЛУБИКА — МЯТА",
+      "name": "«ГОЛУБИКА — МЯТА»",
       "templateId": "template_1788173914879",
       "fieldData": {
-        "name": "ГОЛУБИКА — МЯТА",
+        "name": "«ГОЛУБИКА — МЯТА»",
         "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/under-the-raven-wing/images/lollipops/LD-039.webp",
         "productType": "Витой леденец",
         "composition": "Голубика и мята",
         "description": "Витой леденец с сочетанием голубики и мяты, аккуратно упакованный в праздничную коробочку.",
-        "price": ""
+        "price": "10"
       },
       "id": 1797420000008,
       "shop": "raven",
@@ -3910,15 +3910,15 @@
       "category": "леденцы christmas fair | 2027",
       "group": "леденцы",
       "collection": "christmas fair | 2027",
-      "name": "ВИШНЯ — ГВОЗДИКА",
+      "name": "«ВИШНЯ — ГВОЗДИКА»",
       "templateId": "template_1788173914879",
       "fieldData": {
-        "name": "ВИШНЯ — ГВОЗДИКА",
+        "name": "«ВИШНЯ — ГВОЗДИКА»",
         "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/under-the-raven-wing/images/lollipops/LD-040.webp",
         "productType": "Витой леденец",
         "composition": "Вишня и гвоздика",
         "description": "Витой леденец глубокого вишнёвого оттенка со вкусом вишни и гвоздики в коробочке с растительными мотивами.",
-        "price": ""
+        "price": "10"
       },
       "id": 1797420000009,
       "shop": "raven",
@@ -3928,15 +3928,15 @@
       "category": "леденцы christmas fair | 2027",
       "group": "леденцы",
       "collection": "christmas fair | 2027",
-      "name": "ЛИМОН — ИМБИРЬ",
+      "name": "«ЛИМОН — ИМБИРЬ»",
       "templateId": "template_1788173914879",
       "fieldData": {
-        "name": "ЛИМОН — ИМБИРЬ",
+        "name": "«ЛИМОН — ИМБИРЬ»",
         "image": "https://raw.githubusercontent.com/raven-hd/hogsmeade/main/under-the-raven-wing/images/lollipops/LD-041.webp",
         "productType": "Витой леденец",
         "composition": "Лимон и имбирь",
         "description": "Солнечный витой леденец с сочетанием лимона и имбиря в нарядной тёмной коробочке.",
-        "price": ""
+        "price": "10"
       },
       "id": 1797420000010,
       "shop": "raven",
