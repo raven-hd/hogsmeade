@@ -461,7 +461,20 @@ const byDate=new Map(SEASON.entries.map(p=>[p.date,p]));
 const calendar=Array.from({length:30},(_,i)=>{const release=first+i*DAY,p=byDate.get(dateKey(release));return {id:i+1,release,title:p?.title||'',art:i,ready:!!p?.image};});
 const artURLs=calendar.map(item=>{const image=byDate.get(dateKey(item.release))?.image;return image?seasonRoot+image:null;});
 function rewardAt(item,t=Date.now()){return !item.ready||t<item.release?0:t<item.release+DAY?7:5;}
-function getState(id){try{return JSON.parse(localStorage.getItem(KEY+id)||'null')}catch{return null}}
+function readState(id){try{return JSON.parse(localStorage.getItem(KEY+id)||'null')}catch{return null}}
+function getState(id){
+  const item=calendar[id-1],s=readState(id);
+  if(!item||!s||!validSave(s))return null;
+  if(s.puzzleDate!=null&&s.puzzleDate!==dateKey(item.release))return null;
+  if(s.completed&&(!Number.isFinite(s.completed)||s.groups.length!==1))return null;
+  // Recover the reported legacy day-6 copy without touching any other result.
+  // Exact millisecond timestamps and durations distinguish a copied record from a similar displayed time.
+  if(dateKey(item.release)==='2026-12-21'&&!s.puzzleDate&&s.completed){
+    const previous=readState(id-1);
+    if(s.completed<item.release||(previous?.completed===s.completed&&previous.elapsed===s.elapsed))return null;
+  }
+  return s;
+}
 function setState(id,state){try{localStorage.setItem(KEY+id,JSON.stringify(state));$('saveStatus').textContent='Прогресс сохранен';return true}catch{$('saveStatus').textContent='Сохранение недоступно';return false}}
 function dateMsk(t,full=false){return new Intl.DateTimeFormat('ru-RU',{timeZone:'Europe/Moscow',day:'numeric',month:full?'long':'short',...(full?{hour:'2-digit',minute:'2-digit'}:{})}).format(t)}
 function seeded(seed){return()=>{seed|=0;seed=seed+0x6D2B79F5|0;let t=Math.imul(seed^seed>>>15,1|seed);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
@@ -579,11 +592,37 @@ function arrangeSingles(separateEdges=false,r=Math.random,all=false){
 }
 function validSave(s){return s&&Array.isArray(s.groups)&&s.groups.every(g=>Array.isArray(g.ids)&&g.ids.length&&Number.isFinite(g.x)&&Number.isFinite(g.y)&&g.ids.every(i=>Number.isInteger(i)&&i>=0&&i<N))&&new Set(s.groups.flatMap(g=>g.ids)).size===N&&s.groups.flatMap(g=>g.ids).length===N;}
 function getElapsed(){return elapsed+(started?Date.now()-started:0)}
-function save(){if(!current||!pieces.length)return;let active=held||drag;let stable=active?.g?groups.map(g=>g===active.g?{...g,x:active.origin.x,y:active.origin.y}:g):groups;setState(current.id,{groups:stable,board:{w:W,h:H},elapsed:getElapsed(),completed:completed?.at||null,reward:completed?.reward||0});}
+function save(){if(!current||!pieces.length||!art?.complete)return;let active=held||drag;let stable=active?.g?groups.map(g=>g===active.g?{...g,x:active.origin.x,y:active.origin.y}:g):groups;setState(current.id,{puzzleDate:dateKey(current.release),groups:stable,board:{w:W,h:H},elapsed:getElapsed(),completed:completed?.at||null,reward:completed?.reward||0});}
 function stopClock(){if(started){elapsed+=Date.now()-started;started=0;}}
-function openPuzzle(item){if(!item?.ready||!rewardAt(item))return;let token=++loadToken;current=item;const s=getState(item.id);art=new Image();art.onload=()=>{if(token!==loadToken)return;generatePieces(item.id*1337);completed=s?.completed?{at:s.completed,reward:s.reward}:null;elapsed=s?.elapsed||0;started=completed?0:Date.now();edgeOnly=false;$('edges').classList.remove('active');$('edges').setAttribute('aria-pressed','false');$('calendar').classList.add('hidden');$('game').classList.remove('hidden');boardSize();if(validSave(s)){let bw=s.board?.w||1550,bh=s.board?.h||1000;groups=s.groups.map(g=>({...g,ids:[...g.ids]}));if(Math.max((W/H)/(bw/bh),(bw/bh)/(W/H))>1.30){relocateGroups(bw,bh);}else{W=bw;H=bh;groups.forEach(g=>clampGroup(g));}}else scatter(item.id*874+3);updateSubtitle();resize(true);updateProgress();if(completed)showResult(false);};art.src=artURLs[item.art];}
+function openPuzzle(item){
+  if(current||!item?.ready||!rewardAt(item))return;
+  const token=++loadToken,nextArt=new Image();
+  // Do not change the active puzzle, image, or save key while a new image is still loading.
+  nextArt.onload=()=>{
+    if(token!==loadToken||current)return;
+    const s=getState(item.id);
+    art=nextArt;generatePieces(item.id*1337);
+    completed=s?.completed?{at:s.completed,reward:s.reward}:null;
+    elapsed=s?.elapsed||0;started=completed||document.hidden?0:Date.now();
+    edgeOnly=false;$('edges').classList.remove('active');$('edges').setAttribute('aria-pressed','false');
+    $('calendar').classList.add('hidden');$('game').classList.remove('hidden');
+    boardSize();
+    if(s){
+      let bw=s.board?.w||1550,bh=s.board?.h||1000;
+      groups=s.groups.map(g=>({...g,ids:[...g.ids]}));
+      if(Math.max((W/H)/(bw/bh),(bw/bh)/(W/H))>1.30){relocateGroups(bw,bh);}
+      else{W=bw;H=bh;groups.forEach(g=>clampGroup(g));}
+    }else scatter(item.id*874+3);
+    // All game data now belongs to this item; only now may autosave write it.
+    current=item;
+    updateSubtitle();resize(true);updateProgress();save();
+    if(completed)showResult(false);
+  };
+  nextArt.onerror=()=>{if(token===loadToken&&!current)alert('Не удалось загрузить мозаику. Попробуйте открыть её ещё раз.');};
+  nextArt.src=artURLs[item.art];
+}
 function updateSubtitle(){if(!current)return;$('puzzleDate').textContent=dateLong(current.release);$('compactDate').textContent=dateLong(current.release);$('puzzlePieces').textContent=N+' деталей';$('puzzleReward').textContent=(completed?completed.reward:rewardAt(current))+' билетиков';}
-function back(){++loadToken;cancelHeld();setHand(false);stopClock();save();current=null;drag=null;points.clear();gesture=null;$('modal').classList.add('hidden');$('game').classList.add('hidden');$('calendar').classList.remove('hidden');renderCalendar();}
+function back(){++loadToken;cancelHeld();setHand(false);stopClock();save();current=null;pieces=[];groups=[];art=null;completed=null;elapsed=0;started=0;drag=null;held=null;points.clear();gesture=null;$('modal').classList.add('hidden');$('game').classList.add('hidden');$('calendar').classList.remove('hidden');renderCalendar();}
 function resize(reset=false){if(!current||$('game').classList.contains('hidden')||!pieces.length)return;const b=canvas.getBoundingClientRect(),dpr=Math.min(devicePixelRatio||1,3);if(b.width<2||b.height<2)return;const old=dims,changed=Math.abs(b.width-old.w)>1||Math.abs(b.height-old.h)>1; if(!reset&&!changed&&dpr===old.dpr)return;
   if(!reset&&changed){cancelHeld();drag=null;points.clear();gesture=null;const a=b.width/b.height,oldA=W/H;if(Math.max(a/oldA,oldA/a)>1.30){const ow=W,oh=H;boardSize();relocateGroups(ow,oh);save();}}
   dims={w:b.width,h:b.height,dpr};canvas.width=Math.round(dims.w*dims.dpr);canvas.height=Math.round(dims.h*dims.dpr);fit();}
@@ -642,7 +681,7 @@ function finish(){if(completed||groups.length!==1)return;stopClock();let at=Date
 function showToast(t){$('toast').textContent=t;$('toast').classList.remove('hidden');clearTimeout(toastTimer);toastTimer=setTimeout(()=>$('toast').classList.add('hidden'),1100)}
 function cursor(p){canvas.classList.toggle('dragging',!!held||!!drag?.g);canvas.classList.toggle('panning',handMode||spaceDown||!!drag?.pan||!!gesture);canvas.classList.toggle('idle',!held&&!drag&&!handMode&&!spaceDown&&(!p||completed||!hit(world(p))));}
 function setHand(on){handMode=on;$('hand').classList.toggle('active',on);$('hand').setAttribute('aria-pressed',String(on));cursor();}
-function place(g){if(!g)return;clampGroup(g,true);let n=merge(g);clampGroup(g);if(n)showToast('Соединено!');updateProgress();save();finish();render();}
+function place(g){if(!g)return;clampGroup(g,true);let n=merge(g);clampGroup(g);if(n)showToast('Соединено!');updateProgress();if(groups.length===1)finish();else save();render();}
 function moveHeld(p){if(!held)return;let w=world(p);held.g.x=w.x-held.offset.x;held.g.y=w.y-held.offset.y;clampGroup(held.g,true);render();}
 function cancelHeld(){if(held){held.g.x=held.origin.x;held.g.y=held.origin.y;held=null;render();}if(drag?.g){drag.g.x=drag.origin.x;drag.g.y=drag.origin.y;drag=null;render();}cursor();}
 canvas.addEventListener('contextmenu',e=>e.preventDefault());
