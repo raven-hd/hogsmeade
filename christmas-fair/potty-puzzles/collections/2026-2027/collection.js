@@ -32,6 +32,11 @@ window.RICH_PEACH_COLLECTION = {
       "date": "2026-12-21",
       "title": "Мандариновые снегири",
       "image": "puzzles/2026-12-21.webp"
+    },
+    {
+      "date": "2026-12-22",
+      "title": "Вкус Рождества",
+      "image": "puzzles/2026-12-22.webp"
     }
   ]
 };
