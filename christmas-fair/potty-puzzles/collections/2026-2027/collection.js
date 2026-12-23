@@ -42,6 +42,11 @@ window.RICH_PEACH_COLLECTION = {
       "date": "2026-12-23",
       "title": "Зимний гербарий",
       "image": "puzzles/2026-12-23.webp"
+    },
+    {
+      "date": "2026-12-24",
+      "title": "Сладкий декабрь",
+      "image": "puzzles/2026-12-24.webp"
     }
   ]
 };
