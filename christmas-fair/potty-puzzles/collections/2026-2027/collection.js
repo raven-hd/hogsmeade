@@ -47,6 +47,11 @@ window.RICH_PEACH_COLLECTION = {
       "date": "2026-12-24",
       "title": "Сладкий декабрь",
       "image": "puzzles/2026-12-24.webp"
+    },
+    {
+      "date": "2026-12-25",
+      "title": "Небесная омела",
+      "image": "puzzles/2026-12-25.webp"
     }
   ]
 };
