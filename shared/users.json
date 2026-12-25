@@ -749,6 +749,17 @@
       "slytherinId": "",
       "addrHogsmeade": "",
       "addrHogwarts": "https://dhog.org/viewtopic.php?p=189242#p189242"
+    },
+    {
+      "name": "Адрианна Сноу",
+      "hogsmeadeId": "737",
+      "hogwartsId": "",
+      "gryffindorId": "",
+      "ravenclawId": "",
+      "hufflepuffId": "",
+      "slytherinId": "",
+      "addrHogsmeade": "https://hogsmeade.dhog.org/viewtopic.php?p=14495#p14495",
+      "addrHogwarts": ""
     }
   ]
 }
