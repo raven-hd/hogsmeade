@@ -57,6 +57,11 @@ window.RICH_PEACH_COLLECTION = {
       "date": "2026-12-26",
       "title": "MEOW",
       "image": "puzzles/2026-12-26.webp"
+    },
+    {
+      "date": "2026-12-27",
+      "title": "Гиацинтовая Ракушка",
+      "image": "puzzles/2026-12-27.webp"
     }
   ]
 };
