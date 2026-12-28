@@ -72,6 +72,31 @@ window.RICH_PEACH_COLLECTION = {
       "date": "2026-12-29",
       "title": "Пряный домик",
       "image": "puzzles/2026-12-29.webp"
+    },
+        {
+      "date": "2026-12-30",
+      "title": "У хижины",
+      "image": "puzzles/2026-12-30.webp"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "Первый танец",
+      "image": "puzzles/2026-12-31.webp"
+    },
+    {
+      "date": "2027-01-01",
+      "title": "Потягушки",
+      "image": "puzzles/2027-01-01.webp"
+    },
+    {
+      "date": "2027-01-02",
+      "title": "БезмятежностЬ старостата",
+      "image": "puzzles/2027-01-02.webp"
+    },
+    {
+      "date": "2027-01-03",
+      "title": "Совьи вкусняшки",
+      "image": "puzzles/2027-01-03.webp"
     }
   ]
 };
