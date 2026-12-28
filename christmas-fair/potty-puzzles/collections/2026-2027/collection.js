@@ -67,6 +67,11 @@ window.RICH_PEACH_COLLECTION = {
       "date": "2026-12-28",
       "title": "Между тостами",
       "image": "puzzles/2026-12-28.webp"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "Пряный домик",
+      "image": "puzzles/2026-12-29.webp"
     }
   ]
 };
